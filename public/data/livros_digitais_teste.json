@@ -1,0 +1,36 @@
+{
+  "metadados": {
+    "nome": "Livros digitais públicos para teste",
+    "descricao": "Registros de exemplo com links diretos externos para PDF e audiolivro. A Biblioteca Maria Quitéria não hospeda nem copia os arquivos.",
+    "fonte_catalogo": "Project Gutenberg, Internet Archive e LibriVox",
+    "observacao_direitos": "As obras são clássicos publicados originalmente em domínio público. A situação jurídica pode variar conforme o país e a edição; confirme a legislação local antes de ampliar o acervo."
+  },
+  "registros": [
+    {
+      "id": "digital-publico-frankenstein-1818",
+      "titulo_inferido_do_slug": "Frankenstein; or, The Modern Prometheus",
+      "autor": "Mary Wollstonecraft Shelley",
+      "categoria_principal": "literatura estrangeira",
+      "imagem_capa_publica": "https://www.gutenberg.org/cache/epub/84/pg84.cover.medium.jpg",
+      "pdfUrl": "https://archive.org/download/Frankenstein1818Edition/Frankenstein.pdf",
+      "audioUrl": "https://archive.org/download/frankenstein_shelley/FrankensteinByShelley_64kb_librivox.m4b",
+      "sourceName": "Internet Archive / LibriVox / Project Gutenberg",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/84",
+      "rightsStatus": "Domínio público",
+      "rightsNote": "PDF de edição de 1818 disponibilizado pelo Internet Archive; audiolivro gravado pela LibriVox. As fontes indicam uso público nos Estados Unidos; verificar a legislação brasileira e a edição específica."
+    },
+    {
+      "id": "digital-publico-sherlock-holmes",
+      "titulo_inferido_do_slug": "The Adventures of Sherlock Holmes",
+      "autor": "Arthur Conan Doyle",
+      "categoria_principal": "literatura estrangeira",
+      "imagem_capa_publica": "https://www.gutenberg.org/cache/epub/1661/pg1661.cover.medium.jpg",
+      "pdfUrl": "https://archive.org/download/adventuresofsher001892doyl/adventuresofsher001892doyl.pdf",
+      "audioUrl": "https://archive.org/download/adventures_holmes/Adventures%20of%20Sherlock%20Holmes_librivox.m4b",
+      "sourceName": "Internet Archive / LibriVox / Project Gutenberg",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/1661",
+      "rightsStatus": "Domínio público",
+      "rightsNote": "PDF de edição histórica disponibilizado pelo Internet Archive; audiolivro gravado pela LibriVox. A obra original é antiga, mas direitos podem variar por edição e país; verificar a legislação brasileira."
+    }
+  ]
+}

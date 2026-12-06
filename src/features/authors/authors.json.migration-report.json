@@ -1,0 +1,228 @@
+{
+  "summary": {
+    "total": 509,
+    "applied": 43,
+    "skipped_existing": 50,
+    "skipped_unapproved": 416,
+    "failures": 0,
+    "mode": "apply"
+  },
+  "applied": [
+    {
+      "id": "roberto-shinyashiki",
+      "name": "Roberto Shinyashiki",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Roberto_Shinyashiki.jpg/960px-Roberto_Shinyashiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "oliver-wendell-holmes-sr",
+      "name": "Oliver Wendell Holmes Sr.",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Oliver_Wendell_Holmes_Sr_c1889.jpg/960px-Oliver_Wendell_Holmes_Sr_c1889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "charles-chaplin",
+      "name": "Charles Chaplin",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Charles_Josuah_Chaplin_Liebesgr%C3%BC%C3%9Fe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "d-elhers",
+      "name": "D. Elhers",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Victory_Corps%E2%80%99_Elhers_Cup_participants_tackle_an_obstacle_course_on_their_third_day_%287834894%29.jpg/960px-Victory_Corps%E2%80%99_Elhers_Cup_participants_tackle_an_obstacle_course_on_their_third_day_%287834894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "abilio-diniz",
+      "name": "Abilio Diniz",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Laudo_Natel_-_Valentim_Diniz_-_Abilio_Diniz_%281972%29.jpg/960px-Laudo_Natel_-_Valentim_Diniz_-_Abilio_Diniz_%281972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "abraham-lincoln",
+      "name": "Abraham Lincoln",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Abraham_Lincoln_head_on_shoulders_photo_portrait.jpg/960px-Abraham_Lincoln_head_on_shoulders_photo_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "abraham-maslow",
+      "name": "Abraham Maslow",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Photo_of_Abraham_Harold_Maslow_by_William_Carter_%28cropped%29.jpg/960px-Photo_of_Abraham_Harold_Maslow_by_William_Carter_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "adam-grant",
+      "name": "Adam Grant",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Adam_Grant_%40_SXSW_2017_%2832594725794%29.jpg/960px-Adam_Grant_%40_SXSW_2017_%2832594725794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "adam-mckay",
+      "name": "Adam McKay",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Adam_McKay_%28cropped%29.jpg/960px-Adam_McKay_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "adam-rutherford",
+      "name": "Adam Rutherford",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Adam_Rutherford_QED_01.jpg/960px-Adam_Rutherford_QED_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "adam-smith",
+      "name": "Adam Smith",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Adam_Smith_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "adelia-prado",
+      "name": "Adélia Prado",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mesmo_a_experi%C3%AAncia_suprema_do_amor_n%C3%A3o_foge_%C3%A0_sina_do_que_nos_concerne%2C_luz_e_sombra%2C_gozo_e_dor_-_Ad%C3%A9lia_Prado%2C_1935-.svg/960px-Mesmo_a_experi%C3%AAncia_suprema_do_amor_n%C3%A3o_foge_%C3%A0_sina_do_que_nos_concerne%2C_luz_e_sombra%2C_gozo_e_dor_-_Ad%C3%A9lia_Prado%2C_1935-.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "adlai-stevenson",
+      "name": "Adlai Stevenson",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Adlai_E._Stevenson_LCCN93511636_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "adolf-hitler",
+      "name": "Adolf Hitler",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Bundesarchiv_Bild_121-0723%2C_Marburg-Drau%2C_Adolf_Hitler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "adoniran-barbosa",
+      "name": "Adoniran Barbosa",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Adoniran_Barbosa_%282308406534%29.jpg/960px-Adoniran_Barbosa_%282308406534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "adonis",
+      "name": "Adonis",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Adonis_1859_sv7356.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "adriana-lisboa",
+      "name": "Adriana Lisboa",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/02628_Adriana_Lisboa.jpg/960px-02628_Adriana_Lisboa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "baekhyun",
+      "name": "Baekhyun",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Baekhyun_during_the_Exo_Planet_4_%E2%80%93_Elyxion_concert_on_August_2018.png/960px-Baekhyun_during_the_Exo_Planet_4_%E2%80%93_Elyxion_concert_on_August_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "bakunin",
+      "name": "Bakunin",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Bakunin_Nadar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "ben-shapiro",
+      "name": "Ben Shapiro",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ben_Shapiro_%2842864830152%29_cropped.jpg/960px-Ben_Shapiro_%2842864830152%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "benito-galdos",
+      "name": "Benito Galdós",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Benito_P%C3%A9rez_Gald%C3%B3s_1915_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "benito-mussolini",
+      "name": "Benito Mussolini",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Benito_Mussolini_PSI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "benjamin-disraeli",
+      "name": "Benjamin Disraeli",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Benjamin_Disraeli_%281804%E2%80%931881%29_cropped.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "orson-scott-card",
+      "name": "Orson Scott Card",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Orson_Scott_Card_-_2007_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "orson-welles",
+      "name": "Orson Welles",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Anthony-Perkins-Orson-Welles-The-Trial-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "pabllo-vittar",
+      "name": "Pabllo Vittar",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pabllo_Vittar_-_TVZ_2023_%281%29.png/960px-Pabllo_Vittar_-_TVZ_2023_%281%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "pablo-d-ors",
+      "name": "Pablo d'Ors",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pablo_d%27Ors_-_Festivaletteratura_2012.JPG/960px-Pablo_d%27Ors_-_Festivaletteratura_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "pablo-neruda",
+      "name": "Pablo Neruda",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/BNCL_-_Sal%C3%B3n_Pablo_Neruda.jpg/960px-BNCL_-_Sal%C3%B3n_Pablo_Neruda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "pablo-picasso",
+      "name": "Pablo Picasso",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%28Castres%29_Masque_de_Picasso_par_Pablo_Gargallo_-_Mus%C3%A9e_Goya.jpg/960px-%28Castres%29_Masque_de_Picasso_par_Pablo_Gargallo_-_Mus%C3%A9e_Goya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "padre-antonio-vieira",
+      "name": "Padre Antônio Vieira",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Os_serm%C3%B5es_do_padre_Ant%C3%B4nio_Vieira_.JPG/960px-Os_serm%C3%B5es_do_padre_Ant%C3%B4nio_Vieira_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "padre-fabio-de-melo",
+      "name": "Padre Fábio de Melo",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2014-08-12_show_com_o_Padre_F%C3%A1bio_de_Melo%2C_07.jpg/960px-2014-08-12_show_com_o_Padre_F%C3%A1bio_de_Melo%2C_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "padre-jose-de-anchieta",
+      "name": "Padre José de Anchieta",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Benedito_Calixto_de_Jesus_-_Retrato_do_Padre_Jos%C3%A9_de_Anchieta%2C_Acervo_do_Museu_Paulista_da_USP.jpg/960px-Benedito_Calixto_de_Jesus_-_Retrato_do_Padre_Jos%C3%A9_de_Anchieta%2C_Acervo_do_Museu_Paulista_da_USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "padre-marcelo-rossi",
+      "name": "Padre Marcelo Rossi",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Padre_Marcelo_Rossi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "padre-zezinho",
+      "name": "Padre Zezinho",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Padre_Zezinho_01.jpg/960px-Padre_Zezinho_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "pagu",
+      "name": "Pagu",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bloco_Pagu_-_Av._S%C3%A3o_Lu%C3%ADs_-_Centro2.jpg/960px-Bloco_Pagu_-_Av._S%C3%A3o_Lu%C3%ADs_-_Centro2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "paolo-giordano",
+      "name": "Paolo Giordano",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Paolo_Giordano_-_Festivaletteratura_2008.jpg/960px-Paolo_Giordano_-_Festivaletteratura_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "paolo-mantegazza",
+      "name": "Paolo Mantegazza",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/No_banquete_da_vida_a_amizade_%C3%A9_o_p%C3%A3o%2C_e_o_amor_%C3%A9_o_vinho_-_Paolo_Mantegazza%2C_1831-1910.svg/960px-No_banquete_da_vida_a_amizade_%C3%A9_o_p%C3%A3o%2C_e_o_amor_%C3%A9_o_vinho_-_Paolo_Mantegazza%2C_1831-1910.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "papa-bento-xvi",
+      "name": "Papa Bento XVI",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pope_Benedict_XVI_-_Papa_Bento_XVI_-_Paus_Benedictus_16_-_Lisboa_Lissabon_2010_Creative_Commons_%284646147868%29.jpg/960px-Pope_Benedict_XVI_-_Papa_Bento_XVI_-_Paus_Benedictus_16_-_Lisboa_Lissabon_2010_Creative_Commons_%284646147868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "papa-francisco",
+      "name": "Papa Francisco",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Despedida_a_S.S._Papa_Francisco_-_24472449594.jpg/960px-Despedida_a_S.S._Papa_Francisco_-_24472449594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "papa-joao-paulo-ii",
+      "name": "Papa João Paulo II",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Funchal_%28Madeira%2C_Portugal%29%2C_S%C3%A9_Catedral_do_Funchal%2C_Est%C3%A1tua_do_Papa_Jo%C3%A3o_Paulo_II_--_2025_--_1071.jpg/960px-Funchal_%28Madeira%2C_Portugal%29%2C_S%C3%A9_Catedral_do_Funchal%2C_Est%C3%A1tua_do_Papa_Jo%C3%A3o_Paulo_II_--_2025_--_1071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "papa-joao-xxiii",
+      "name": "Papa João XXIII",
+      "photoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Est%C3%A1tua_Papa_Jo%C3%A3o_XXIII_-_Linhares_1.jpg/960px-Est%C3%A1tua_Papa_Jo%C3%A3o_XXIII_-_Linhares_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "id": "papa-pio-xii",
+      "name": "Papa Pio XII",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Papa_Pio_XII_Eugenio_Pacelli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "id": "paramahansa-yogananda",
+      "name": "Paramahansa Yogananda",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Paramahansa_Yogananda_Standard_Pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+  ],
+  "failures": []
+}

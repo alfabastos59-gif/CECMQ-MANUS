@@ -1,0 +1,410 @@
+@import "tailwindcss" source(none);
+@import "tw-animate-css";
+@import "./features/authors/authors.css";
+@source "../src";
+
+/* Movimento: curvas com mais "punch" (ease-out forte) em todas as classes transition-* */
+@theme {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --default-transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  --default-transition-duration: 180ms;
+}
+
+@theme inline {
+  --font-display: "Baloo 2", "Fredoka", system-ui, sans-serif;
+  --color-background: var(--quiterio-background);
+  --color-foreground: var(--quiterio-foreground);
+  --color-secondary: var(--quiterio-secondary);
+  --color-secondary-foreground: var(--secondary-foreground, var(--quiterio-foreground));
+  --color-primary: var(--quiterio-primary);
+  --color-primary-foreground: var(--primary-foreground, var(--quiterio-foreground));
+  --color-muted: var(--muted, var(--quiterio-secondary));
+  --color-muted-foreground: var(--quiterio-muted);
+  --color-card: var(--card, var(--quiterio-secondary));
+  --color-card-foreground: var(--card-foreground, var(--quiterio-foreground));
+  --color-popover: var(--card, var(--quiterio-secondary));
+  --color-popover-foreground: var(--quiterio-foreground);
+  --color-success: var(--success, #22c55e);
+  --color-input: var(--quiterio-border);
+  --color-border: var(--quiterio-border);
+  --color-accent: var(--accent, var(--quiterio-secondary));
+  --color-accent-foreground: var(--accent-foreground, var(--quiterio-foreground));
+  --color-ring: var(--quiterio-primary);
+  --color-destructive: var(--quiterio-error);
+  --color-destructive-foreground: var(--destructive-foreground, #fff);
+  --color-library-wine: #8e0027;
+  --color-library-wine-dark: #650019;
+  --color-library-cream: #fff9f5;
+  --color-library-pink: #f9e8ec;
+  --color-library-ink: #2c2527;
+  --color-library-muted: #8e8588;
+  --color-library-green: #15803d;
+  --color-library-green-dark: #166534;
+  --color-library-orange: #ea580c;
+  --color-library-orange-light: #fff7ed;
+}
+:root {
+  --quiterio-background: #13072b;
+  --quiterio-foreground: #f1f5f9;
+  --quiterio-secondary: #1f0b3b;
+  --quiterio-primary: #15803d;
+  --quiterio-muted: #cbd5e1;
+  --quiterio-border: #643594;
+  --quiterio-error: #fb7185;
+  --quiterio-shadow: 0 15px 45px #0a041680;
+  --quiterio-stripe: linear-gradient(90deg, #F08A3C 0% 25%, #17A67D 25% 50%, #E24B4B 50% 75%, #2B8FD1 75% 100%);
+}
+.quiterio-stripe { background: var(--quiterio-stripe); }
+.quiterio-window { box-shadow: var(--quiterio-shadow); }
+.quiterio-window [data-streamdown] { overflow-wrap: anywhere; }
+
+/* ===== Missão Quitério (scoped) ===== */
+.missao-scope {
+  --quiz-button-foreground: #000000;
+  --radius: 1.25rem;
+  --background: oklch(0.2 0.12 268);
+  --foreground: oklch(0.97 0.01 260);
+  --card: oklch(0.27 0.15 265);
+  --card-foreground: oklch(0.97 0.01 260);
+  --primary: oklch(0.83 0.17 85);
+  --primary-foreground: oklch(0.2 0.1 268);
+  --secondary: oklch(0.33 0.16 263);
+  --secondary-foreground: oklch(0.97 0.01 260);
+  --muted: oklch(0.3 0.13 265);
+  --muted-foreground: oklch(0.78 0.05 260);
+  --accent: oklch(0.82 0.13 210);
+  --accent-foreground: oklch(0.2 0.1 268);
+  --success: oklch(0.78 0.18 150);
+  --destructive: oklch(0.66 0.22 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.45 0.15 240 / 60%);
+  --input: oklch(0.45 0.15 240 / 60%);
+  --ring: oklch(0.82 0.13 210);
+  --quiterio-background: var(--background);
+  --quiterio-foreground: var(--foreground);
+  --quiterio-secondary: var(--secondary);
+  --quiterio-primary: var(--primary);
+  --quiterio-muted: var(--muted-foreground);
+  --quiterio-border: var(--border);
+  --quiterio-error: var(--destructive);
+  font-family: "Nunito", system-ui, sans-serif;
+  color: var(--foreground);
+  min-height: 100vh;
+  background:
+    radial-gradient(1px 1px at 10% 20%, oklch(1 0 0 / 70%) 50%, transparent 51%),
+    radial-gradient(1px 1px at 70% 15%, oklch(1 0 0 / 60%) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 40% 80%, oklch(1 0 0 / 50%) 50%, transparent 51%),
+    radial-gradient(ellipse at 50% 20%, oklch(0.4 0.2 262), var(--background) 65%);
+  background-size: 320px 320px, 280px 280px, 360px 360px, 100% 100%;
+}
+.missao-scope h1, .missao-scope h2, .missao-scope h3 { font-family: var(--font-display); }
+.missao-scope * { border-color: var(--border); }
+.glow-card {
+  background: radial-gradient(oklch(1 0 0 / 14%) 1.2px, transparent 1.4px) 0 0 / 9px 9px, linear-gradient(170deg, oklch(0.6 0.19 255), oklch(0.45 0.2 262));
+  border: 3px solid oklch(1 0 0);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 0 oklch(0.3 0.15 262), 0 0 24px oklch(0.6 0.19 255 / 45%);
+}
+/* Janelas da Missão: fundo sólido laranja para esconder o logo de trás */
+.missao-scope .fixed.inset-0 > div {
+  background: radial-gradient(oklch(1 0 0 / 14%) 1.2px, transparent 1.4px) 0 0 / 9px 9px, linear-gradient(170deg, oklch(0.6 0.19 255), oklch(0.45 0.2 262)) !important;
+  border: 3px solid oklch(1 0 0) !important;
+  border-radius: 1.75rem !important;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.login-card {
+  background: radial-gradient(oklch(1 0 0 / 14%) 1.2px, transparent 1.4px) 0 0 / 9px 9px, linear-gradient(170deg, oklch(0.6 0.19 255), oklch(0.45 0.2 262));
+  border: 3px solid var(--primary);
+  border-radius: var(--radius);
+  box-shadow:
+    0 0 0 4px color-mix(in oklch, var(--primary) 25%, transparent),
+    0 0 44px color-mix(in oklch, var(--primary) 55%, transparent),
+    0 0 90px color-mix(in oklch, var(--accent) 35%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+@keyframes missao-gatinho-caminha {
+  0% { left: 0.5rem; transform: translateY(2px) rotate(-2deg); }
+  50% { left: calc(100% - 5.5rem); transform: translateY(-3px) rotate(2deg); }
+  100% { left: 0.5rem; transform: translateY(2px) rotate(-2deg); }
+}
+
+@keyframes missao-barra-carrega {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}
+
+.missao-gatinho {
+  animation: missao-gatinho-caminha 4.5s ease-in-out infinite;
+}
+
+.missao-barra-carrega {
+  animation: missao-barra-carrega 1.8s ease-in-out infinite;
+}
+
+.ranking-page {
+  background:
+    radial-gradient(circle at 15% 15%, rgb(37 99 235 / 35%), transparent 25%),
+    radial-gradient(circle at 85% 35%, rgb(8 145 178 / 30%), transparent 28%),
+    radial-gradient(circle at 50% 100%, rgb(30 64 175 / 40%), transparent 35%),
+    #050b3d;
+}
+
+.ranking-hero,
+.ranking-board,
+.ranking-scoreboard {
+  background: linear-gradient(135deg, rgb(15 23 102 / 92%), rgb(8 47 125 / 88%));
+}
+
+.ranking-board {
+  background-image:
+    radial-gradient(1px 1px at 12% 20%, white 50%, transparent 51%),
+    radial-gradient(1px 1px at 80% 30%, rgb(165 243 252) 50%, transparent 51%),
+    radial-gradient(1px 1px at 45% 75%, rgb(253 224 71) 50%, transparent 51%),
+    linear-gradient(135deg, rgb(15 23 102 / 92%), rgb(8 47 125 / 88%));
+  background-size: 150px 130px, 190px 170px, 220px 180px, 100% 100%;
+}
+
+.ranking-track {
+  background: linear-gradient(160deg, rgb(30 64 175 / 90%), rgb(15 23 92 / 95%));
+}
+
+.ranking-track-glow {
+  background: linear-gradient(90deg, #facc15, #22d3ee, #c084fc, #34d399);
+  box-shadow: 0 0 18px rgb(34 211 238 / 75%);
+}
+
+.ranking-artboard {
+  background: #06134d;
+  box-shadow: inset 0 0 30px rgb(34 211 238 / 25%);
+}
+
+.ranking-house {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 80px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 2px solid rgb(103 232 249 / 85%);
+  border-radius: 1rem;
+  background: linear-gradient(145deg, #2563eb, #4338ca);
+  box-shadow: inset 0 2px 0 rgb(255 255 255 / 25%), 0 0 14px rgb(34 211 238 / 35%);
+  color: white;
+  text-align: center;
+  transition: transform 180ms ease, filter 180ms ease;
+}
+
+.ranking-house:hover {
+  transform: translateY(-4px) rotate(-1deg);
+  filter: brightness(1.15);
+}
+
+.ranking-house strong {
+  font-size: 0.72rem;
+  color: rgb(224 242 254 / 85%);
+}
+
+.ranking-house-start {
+  background: linear-gradient(145deg, #f59e0b, #ea580c);
+  border-color: #fde047;
+}
+
+.ranking-house-finish {
+  background: linear-gradient(145deg, #facc15, #ea580c);
+  border-color: #fef08a;
+}
+
+.ranking-player-token {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  height: 2rem;
+  width: 2rem;
+  transform: translate(-50%, -50%);
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  border-radius: 999px;
+  color: #050b3d;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 10px rgb(255 255 255 / 70%);
+}
+
+.ranking-avatar-image {
+  height: 100%;
+  width: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.ranking-character-name {
+  z-index: 6;
+  display: flex;
+  min-width: 5.5rem;
+  max-width: 8.5rem;
+  transform: translate(-50%, -50%);
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid rgb(255 255 255 / 85%);
+  border-radius: 0.7rem;
+  background: linear-gradient(135deg, rgb(15 23 102 / 96%), rgb(30 64 175 / 96%));
+  padding: 0.25rem 0.5rem;
+  color: white;
+  text-align: center;
+  box-shadow: 0 0 12px rgb(34 211 238 / 65%);
+  pointer-events: none;
+  transition: left 900ms cubic-bezier(.22, 1, .36, 1), top 900ms cubic-bezier(.22, 1, .36, 1), box-shadow 300ms ease;
+}
+
+.ranking-character-name::after {
+  content: "🚗";
+  position: absolute;
+  right: -0.75rem;
+  bottom: -0.65rem;
+  font-size: 1rem;
+  filter: drop-shadow(0 0 4px rgb(253 224 71 / 90%));
+}
+
+.ranking-character-name strong {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: clamp(0.55rem, 1.2vw, 0.85rem);
+}
+
+.ranking-character-name .ranking-avatar-image {
+  height: 1.5rem;
+  width: 1.5rem;
+  margin-bottom: 0.1rem;
+  border: 1px solid rgb(255 255 255 / 80%);
+}
+
+.ranking-character-name small {
+  color: var(--primary);
+  font-size: clamp(0.5rem, 1vw, 0.7rem);
+  font-weight: 800;
+}
+
+.ranking-row {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  border-bottom: 1px solid rgb(165 243 252 / 18%);
+  border-radius: 0.9rem;
+  padding: 0.55rem 0.35rem;
+}
+
+.ranking-row-leader {
+  background: linear-gradient(90deg, rgb(250 204 21 / 22%), transparent);
+}
+
+/* Botões estilo Quiz: laranja em pílula com contorno branco */
+.missao-scope .glow-card button[class*="amber"],
+.missao-scope .login-card button[class*="amber"],
+.missao-scope .fixed.inset-0 button[class*="amber"] {
+  background: linear-gradient(180deg, oklch(0.8 0.17 65), oklch(0.68 0.2 45)) !important;
+  color: var(--quiz-button-foreground) !important;
+  border: 3px solid oklch(1 0 0) !important;
+  border-radius: 9999px !important;
+  font-weight: 900;
+  text-transform: uppercase;
+  text-shadow: none;
+  box-shadow: 0 4px 0 oklch(0.45 0.15 40);
+}
+/* ===== Responsividade global (celular < 768px, tablet 768–1023px, desktop ≥ 1024px) ===== */
+html, body { max-width: 100%; overflow-x: hidden; }
+img, video, canvas, svg, iframe { max-width: 100%; }
+img, video { height: auto; }
+.overflow-x-auto { -webkit-overflow-scrolling: touch; max-width: 100%; }
+.overflow-x-auto > table { min-width: 640px; }
+.overflow-x-auto > table th, .overflow-x-auto > table td { white-space: nowrap; }
+
+@media (max-width: 767px) {
+  /* Evita zoom automático do iPhone ao tocar em campos */
+  input, select, textarea { font-size: 16px !important; }
+  /* Alvos de toque confortáveis */
+  button, [role="button"], a.btn, select { min-height: 40px; }
+  /* Modais cabem na tela */
+  .fixed.inset-0 > div[class*="max-w-"] { max-height: 92dvh; overflow-y: auto; }
+  h1 { font-size: clamp(1.5rem, 7vw, 2.25rem); line-height: 1.15; }
+  h2 { font-size: clamp(1.25rem, 5.5vw, 1.75rem); line-height: 1.2; }
+  p, li { overflow-wrap: anywhere; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .fixed.inset-0 > div[class*="max-w-"] { max-height: 90dvh; overflow-y: auto; }
+}
+
+
+/* =====================================================================
+   Camada de polimento (UI/UX): acessibilidade, toque, tipografia, movimento
+   Em @layer base, então qualquer classe utilitária do Tailwind continua vencendo.
+   ===================================================================== */
+@layer base {
+  :root { color-scheme: dark; }
+  html { -webkit-text-size-adjust: 100%; text-rendering: optimizeLegibility; }
+  body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+  /* Tipografia: títulos equilibrados, parágrafos sem "viúvas", números alinhados */
+  h1, h2, h3 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
+  table, .tabular { font-variant-numeric: tabular-nums; }
+
+  /* Toque: sem atraso de 300ms nem flash cinza no iOS/Android */
+  button, a, [role="button"], summary, label, select, input[type="checkbox"], input[type="radio"] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Feedback de pressão em todo botão (as classes active:scale-* existentes têm prioridade) */
+  button:not(:disabled):not([aria-disabled="true"]), [role="button"]:not([aria-disabled="true"]) {
+    transition-property: color, background-color, border-color, box-shadow, opacity, transform, scale, filter;
+  }
+  button:not(:disabled):active, [role="button"]:not([aria-disabled="true"]):active { scale: 0.97; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+
+  ::selection { background: rgb(192 132 252 / 40%); color: #fff; }
+}
+
+/* Foco visível para teclado (mesmo nos botões com outline-none), sem duplicar anéis já definidos */
+:where(button, a, [role="button"], summary, [tabindex]):focus-visible:not([class*="focus-visible:ring"]):not([class*="focus-visible:outline"]):not([class*="focus:ring"]) {
+  outline: 2px solid #c084fc;
+  outline-offset: 2px;
+  border-radius: inherit;
+}
+:where(input, select, textarea):focus-visible { outline-offset: 2px; }
+
+/* Barra de rolagem discreta, no tom do tema roxo */
+* { scrollbar-width: thin; scrollbar-color: #643594 transparent; }
+.scrollbar-none { scrollbar-width: none; }
+
+/* Alvos de toque de 44px em telas sensíveis ao toque */
+@media (pointer: coarse) {
+  button, [role="button"], select, summary { min-height: 44px; }
+  button:has(> svg:only-child) { min-width: 44px; }
+}
+
+/* Respeita quem prefere menos movimento (mantém só o spinner de carregamento) */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *:not(.animate-spin), *:not(.animate-spin)::before, *:not(.animate-spin)::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

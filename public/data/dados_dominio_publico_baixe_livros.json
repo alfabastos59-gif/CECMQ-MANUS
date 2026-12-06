@@ -1,0 +1,162 @@
+{
+  "fonte": {
+    "url": "https://www.baixelivros.com.br/dominio-publico",
+    "titulo": "Domínio Público | Baixe Livros",
+    "data_extracao": "2026-12-05",
+    "metodo": "Leitura do conteúdo público renderizado da página",
+    "observacao": "A extração direta do HTML foi bloqueada pelo servidor. O arquivo contém todo o conteúdo textual público obtido na leitura da página; URLs individuais de livros e imagens não foram expostas no conteúdo extraído."
+  },
+  "titulo_pagina": "Domínio Público",
+  "autores_em_destaque": [
+    {
+      "nome": "Machado de Assis",
+      "descricao": "Um dos maiores nomes da literatura brasileira. Autor de romances, contos e crônicas marcados por ironia, profundidade psicológica e crítica social."
+    },
+    {
+      "nome": "José de Alencar",
+      "descricao": "Autor fundamental do romantismo brasileiro, com obras que retratam o Brasil indígena, urbano, histórico e regional."
+    },
+    {
+      "nome": "Aluísio Azevedo",
+      "descricao": "Grande representante do naturalismo no Brasil, conhecido por narrativas fortes, observação social e crítica aos costumes de sua época."
+    },
+    {
+      "nome": "Lima Barreto",
+      "descricao": "Escritor atento às injustiças sociais, à vida urbana e às contradições do Brasil, com uma linguagem direta e profundamente humana."
+    },
+    {
+      "nome": "Dante Alighieri",
+      "descricao": "Um dos maiores autores da literatura universal, conhecido especialmente por sua obra-prima, A Divina Comédia."
+    }
+  ],
+  "categorias": [
+    {
+      "nome": "Literatura Brasileira",
+      "descricao": "Descubra obras que retratam a diversidade, a cultura e as transformações do Brasil",
+      "livros": [
+        {"titulo": "Dom Casmurro", "autor": "Machado de Assis"},
+        {"titulo": "O Alienista", "autor": "Machado de Assis"},
+        {"titulo": "O Cortiço", "autor": "Aluísio Azevedo"},
+        {"titulo": "Memórias Póstumas de Brás Cubas", "autor": "Machado de Assis"},
+        {"titulo": "Iracema", "autor": "José de Alencar"},
+        {"titulo": "Senhora", "autor": "José de Alencar"},
+        {"titulo": "Helena", "autor": "Machado de Assis"},
+        {"titulo": "Quincas Borba: Enem e Vestibulares", "autor": "Machado de Assis"},
+        {"titulo": "Os Sertões", "autor": "Euclides da Cunha"},
+        {"titulo": "Vidas Secas", "autor": "Graciliano Ramos"},
+        {"titulo": "Triste Fim de Policarpo Quaresma", "autor": "Lima Barreto"},
+        {"titulo": "O Espelho", "autor": "Machado de Assis"},
+        {"titulo": "O Saci", "autor": "Monteiro Lobato"},
+        {"titulo": "Cinco Minutos", "autor": "José de Alencar"},
+        {"titulo": "Macunaíma", "autor": "Mário de Andrade"}
+      ]
+    },
+    {
+      "nome": "Literatura Portuguesa",
+      "livros": [
+        {"titulo": "Os Lusíadas", "autor": "Luís de Camões"},
+        {"titulo": "Sonetos", "autor": "Luís de Camões"},
+        {"titulo": "Amor de Perdição", "autor": "Camilo Castelo Branco"},
+        {"titulo": "Os Maias", "autor": "Eça de Queirós"},
+        {"titulo": "Desassossego", "autor": "Fernando Pessoa"},
+        {"titulo": "Os Sermões", "autor": "Pe. Antônio Vieira"},
+        {"titulo": "A Relíquia", "autor": "Eça de Queirós"},
+        {"titulo": "O Primo Basílio", "autor": "Eça de Queirós"},
+        {"titulo": "Cancioneiro", "autor": "Fernando Pessoa"},
+        {"titulo": "Eurico, o Presbítero", "autor": "Alexandre Herculano"},
+        {"titulo": "Canções e Elegias", "autor": "Luís de Camões"},
+        {"titulo": "Contos", "autor": "Eça de Queirós"},
+        {"titulo": "O Condenado", "autor": "Camilo Castelo Branco"},
+        {"titulo": "A Perfeição", "autor": "Eça de Queirós"},
+        {"titulo": "A Ilustre Casa de Ramires", "autor": "Eça de Queirós"}
+      ]
+    },
+    {
+      "nome": "Literatura Estrangeira",
+      "descricao": "Viaje por diferentes países, culturas e épocas através de grandes obras da literatura mundial",
+      "livros": [
+        {"titulo": "A Arte da Guerra", "autor": "Sun Tzu"},
+        {"titulo": "A Revolução dos Bichos", "autor": "George Orwell"},
+        {"titulo": "Alice no País das Maravilhas", "autor": "Lewis Carroll"},
+        {"titulo": "A Morte de Ivan Ilitch", "autor": "Liev Tolstói"},
+        {"titulo": "A Metamorfose", "autor": "Franz Kafka"},
+        {"titulo": "Crime e Castigo", "autor": "Fiódor Dostoiévski"},
+        {"titulo": "Odisséia", "autor": "Homero"},
+        {"titulo": "Memórias do Subsolo", "autor": "Fiódor Dostoiévski"},
+        {"titulo": "A Divina Comédia", "autor": "Dante Alighieri"},
+        {"titulo": "De Quanta Terra um Homem Precisa?", "autor": "Liev Tolstói"},
+        {"titulo": "Romeu e Julieta", "autor": "William Shakespeare"},
+        {"titulo": "O Idiota", "autor": "Fiódor Dostoiévski"},
+        {"titulo": "Moby Dick: A Baleia Branca", "autor": "Herman Melville"},
+        {"titulo": "Os Irmãos Karamázov", "autor": "Fiódor Dostoiévski"}
+      ]
+    },
+    {
+      "nome": "Literatura de Cordel",
+      "descricao": "Descubra narrativas rimadas repletas de humor, tradição, criatividade e sabedoria popular",
+      "livros": [
+        {"titulo": "Liberdade de Ser Mulher – Barro, Brilho e…", "autor": null},
+        {"titulo": "O Casamento do Bode com a Raposa", "autor": null},
+        {"titulo": "Nosso Pé de Cordel Encantado", "autor": "Vários autores"},
+        {"titulo": "A Chegada de Lampião no Céu", "autor": null, "edicao": "8ª Edição"},
+        {"titulo": "Nossos Cordéis", "autor": "Teones Suzano"},
+        {"titulo": "A Seca do Ceará", "autor": "Leandro Gomes"},
+        {"titulo": "A Mulher Roubada", "autor": "Leandro Gomes"},
+        {"titulo": "Antônio Silvino: O Rei dos Cangaceiros", "autor": null},
+        {"titulo": "As Proezas de um Namorado Mofino", "autor": null},
+        {"titulo": "A Carta do Pistoleiro Mainha à Sociedade", "autor": null},
+        {"titulo": "A Terrível História da Perna Cabeluda", "autor": null},
+        {"titulo": "Coxinha de Macaxeira", "autor": "Pedro da Fonseca"},
+        {"titulo": "Afonso Arinus", "autor": "Crispiano Neto"}
+      ]
+    },
+    {
+      "nome": "Literatura Infantil",
+      "descricao": "Livros divertidos e educativos para acompanhar as primeiras descobertas das crianças",
+      "livros": [
+        {"titulo": "Fábulas de Esopo", "autor": null},
+        {"titulo": "Rapunzel", "autor": "Irmãos Grimm"},
+        {"titulo": "O Rouxinol e o Imperador", "autor": "Hans Andersen"},
+        {"titulo": "A Roupa Nova do Imperador", "autor": "Hans Andersen"},
+        {"titulo": "Reinações de Narizinho", "autor": "Monteiro Lobato"},
+        {"titulo": "A Maravilhosa Terra de Oz", "autor": "L. Frank Baum"},
+        {"titulo": "Peter Pan", "autor": "Monteiro Lobato"},
+        {"titulo": "História das Invenções", "autor": "Monteiro Lobato"},
+        {"titulo": "Histórias da Avozinha", "autor": "Figueiredo Pimentel"},
+        {"titulo": "Amanda e os Nanorobôs", "autor": "Eliú Quintiliano"}
+      ]
+    }
+  ],
+  "perguntas_frequentes": [
+    {
+      "pergunta": "O que é a página Domínio Público do Baixe Livros e quais obras posso encontrar nela?",
+      "resposta": "Com o propósito de resgatar grandes clássicos com o rigor e a qualidade que eles merecem, o Baixe Livros oferece um acervo gratuito em um ambiente virtual seguro. Na página Domínio Público, é possível explorar obras organizadas em categorias como literatura brasileira, literatura portuguesa, literatura estrangeira, literatura de cordel e literatura infantil, proporcionando uma excelente experiência de leitura. O acervo reúne autores brasileiros, portugueses e estrangeiros, incluindo nomes como Machado de Assis, José de Alencar, Aluísio Azevedo, Euclides da Cunha, Lima Barreto, Luís de Camões, Eça de Queirós, Fernando Pessoa, Dante Alighieri, William Shakespeare, Homero, Franz Kafka, Fiódor Dostoiévski, George Orwell, Lewis Carroll e diversos outros autores clássicos. Os livros digitais podem ser acessados por celulares, tablets, computadores e outros dispositivos compatíveis, conforme o formato disponível."
+    },
+    {
+      "pergunta": "Todo livro gratuito disponível no Baixe Livros está em domínio público?",
+      "resposta": "Não. Um livro pode ser gratuito sem estar em domínio público. Algumas obras são disponibilizadas gratuitamente mediante autorização do autor ou da editora, enquanto outras são distribuídas por meio de licenças específicas que permitem seu acesso e compartilhamento. Por isso, o Baixe Livros não disponibiliza apenas obras em domínio público. O site também pode oferecer livros gratuitos autorizados, materiais educativos, conteúdos próprios e publicações distribuídas sob licenças permitidas."
+    },
+    {
+      "pergunta": "O que significa uma obra estar em domínio público e por que isso é importante?",
+      "resposta": "Uma obra entra em domínio público quando os direitos autorais patrimoniais deixam de restringir sua utilização, conforme os prazos estabelecidos pela legislação. Isso significa que a sociedade pode utilizar a obra sem precisar solicitar autorização aos antigos titulares desses direitos. Os direitos autorais protegem uma obra e garantem determinados direitos ao autor e aos seus sucessores durante um período específico. Quando esse prazo termina, a obra passa a integrar o domínio público, possibilitando maior circulação cultural, além da criação de novas edições, estudos, adaptações e outros projetos. O domínio público é importante porque contribui para a preservação da memória cultural, amplia o acesso à educação e permite que novas gerações leiam, estudem, adaptem e compartilhem grandes obras da literatura."
+    },
+    {
+      "pergunta": "Como saber se uma obra está em domínio público?",
+      "resposta": "Para determinar se uma obra está em domínio público, é necessário observar informações como o autor, a data de seu falecimento, o país de origem, a edição utilizada, a existência de tradução e a legislação aplicável. Sempre que possível, o Baixe Livros busca organizar e disponibilizar obras cuja distribuição seja permitida. No Brasil, em regra, os direitos autorais patrimoniais permanecem protegidos por 70 anos após a morte do autor, contados a partir de 1º de janeiro do ano seguinte ao falecimento. Por esse motivo, algumas obras entram em domínio público em um ano específico: isso acontece quando o prazo legal de proteção chega ao fim. Também é necessário ter atenção às obras traduzidas. Mesmo que o texto original esteja em domínio público, uma tradução específica pode possuir proteção autoral própria. O mesmo cuidado deve ser adotado em relação a edições que contenham ilustrações, notas editoriais, comentários, prefácios, adaptações ou outros elementos produzidos posteriormente."
+    },
+    {
+      "pergunta": "O Baixe Livros possui parceria com outros projetos de domínio público?",
+      "resposta": "Sim. O Baixe Livros é parceiro da biblioteca internacional Archive Public Domain, uma iniciativa dedicada à organização, preservação e divulgação de obras em domínio público. Essa parceria reforça nosso compromisso em ampliar o acesso à leitura, à cultura e ao conhecimento por meio de bibliotecas digitais e acervos gratuitos."
+    },
+    {
+      "pergunta": "O que faço se encontrar alguma dúvida sobre direitos autorais?",
+      "resposta": "Caso identifique alguma questão relacionada a direitos autorais, você pode entrar em contato com o Baixe Livros para análise. O conteúdo poderá ser revisado, atualizado ou removido, se necessário. Para solicitações relacionadas a direitos autorais, acesse o suporte de direitos autorais."
+    }
+  ],
+  "links_conhecidos": [
+    {
+      "texto": "Página de origem",
+      "url": "https://www.baixelivros.com.br/dominio-publico"
+    }
+  ]
+}

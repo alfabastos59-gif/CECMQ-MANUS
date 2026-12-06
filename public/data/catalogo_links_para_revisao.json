@@ -1,0 +1,69 @@
+{
+  "metadados": {
+    "tipo": "exemplo_de_interface",
+    "descricao": "Candidatos ilustrativos para testar a fila de revisão manual. Não são links aprovados e não devem ser liberados automaticamente.",
+    "limite_aprovacao_automatica": 0.8
+  },
+  "registros": [
+    {
+      "id": "revisao-exemplo-001",
+      "titulo": "Frankenstein; or, The Modern Prometheus",
+      "autor": "Mary Wollstonecraft Shelley",
+      "categoria": "literatura estrangeira",
+      "confidence": 0.64,
+      "motivo": "Título compatível, mas a edição encontrada e o autor precisam ser confirmados antes da publicação.",
+      "candidatos": [
+        {
+          "tipo": "PDF",
+          "url": "https://archive.org/details/Frankenstein1818Edition",
+          "confidence": 0.64,
+          "observacao": "Página da fonte para conferência manual; não é um link direto aprovado."
+        },
+        {
+          "tipo": "áudio",
+          "url": "https://librivox.org/frankenstein-or-modern-prometheus-by-mary-w-shelley/",
+          "confidence": 0.61,
+          "observacao": "Página LibriVox para conferir edição e idioma."
+        }
+      ]
+    },
+    {
+      "id": "revisao-exemplo-002",
+      "titulo": "The Adventures of Sherlock Holmes",
+      "autor": "Arthur Conan Doyle",
+      "categoria": "literatura estrangeira",
+      "confidence": 0.73,
+      "motivo": "Existem várias edições e gravações semelhantes; confirmar se a edição candidata corresponde ao título catalogado.",
+      "candidatos": [
+        {
+          "tipo": "PDF",
+          "url": "https://archive.org/details/adventuresofsher001892doyl",
+          "confidence": 0.73,
+          "observacao": "Edição histórica candidata."
+        },
+        {
+          "tipo": "áudio",
+          "url": "https://librivox.org/the-adventures-of-sherlock-holmes/",
+          "confidence": 0.69,
+          "observacao": "Gravação candidata para conferência."
+        }
+      ]
+    },
+    {
+      "id": "revisao-exemplo-003",
+      "titulo": "Obra com correspondência parcial",
+      "autor": "Autor não identificado",
+      "categoria": "não classificado",
+      "confidence": 0.38,
+      "motivo": "A busca encontrou somente uma correspondência parcial de título, sem autor e sem confirmação de domínio público.",
+      "candidatos": [
+        {
+          "tipo": "fonte",
+          "url": "https://www.gutenberg.org/",
+          "confidence": 0.38,
+          "observacao": "Usar apenas como ponto de partida para pesquisa; não liberar este registro."
+        }
+      ]
+    }
+  ]
+}

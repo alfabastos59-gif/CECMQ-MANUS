@@ -1,0 +1,2 @@
+CREATE POLICY "Capas da biblioteca legiveis" ON storage.objects FOR SELECT TO anon, authenticated USING (bucket_id = 'capas' AND lower(storage.extension(name)) IN ('jpg', 'jpeg', 'png', 'webp', 'gif', 'avif'));
+CREATE POLICY "Novas capas da biblioteca" ON storage.objects FOR INSERT TO anon, authenticated WITH CHECK (bucket_id = 'capas' AND name ~ '^[0-9a-f-]{36}\.(jpg|jpeg|png|webp|gif|avif)$' AND lower(metadata->>'mimetype') IN ('image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/avif'));

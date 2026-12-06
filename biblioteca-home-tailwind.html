@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biblioteca Maria Quitéria — Início</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              library: {
+                wine: '#8E0027',
+                wineDark: '#650019',
+                cream: '#FFF9F5',
+                pink: '#F9E8EC',
+                ink: '#2C2527',
+                muted: '#8E8588'
+              }
+            },
+            boxShadow: {
+              soft: '0 12px 34px rgba(92, 21, 42, 0.09)'
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+      .scrollbar-hidden::-webkit-scrollbar { display: none; }
+      .scrollbar-hidden { scrollbar-width: none; }
+    </style>
+  </head>
+
+  <body class="min-h-screen bg-library-cream text-library-ink">
+    <div id="backdrop" class="fixed inset-0 z-30 hidden bg-black/40 lg:hidden"></div>
+
+    <aside id="sidebar" class="fixed inset-y-0 left-0 z-40 flex w-72 -translate-x-full flex-col border-r border-rose-100 bg-white px-5 py-6 transition-transform duration-300 lg:translate-x-0">
+      <div class="mb-10 flex items-center gap-3 px-2">
+        <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-library-wine text-xl font-black text-white shadow-lg shadow-rose-900/20">M</div>
+        <div>
+          <strong class="block text-lg leading-tight text-library-wine">Maria Quitéria</strong>
+          <span class="text-xs text-library-muted">Biblioteca virtual</span>
+        </div>
+      </div>
+
+      <nav class="space-y-1.5" aria-label="Navegação principal">
+        <button data-nav="inicio" class="nav-item flex w-full items-center gap-3 rounded-xl bg-library-wine px-4 py-3 text-left text-sm font-semibold text-white shadow-sm">
+          <span>⌂</span><span>Início</span>
+        </button>
+        <button data-nav="explorar" class="nav-item flex w-full items-center gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium text-library-muted transition hover:bg-library-pink hover:text-library-wine">
+          <span>⌕</span><span>Explorar catálogo</span>
+        </button>
+        <button data-nav="baixe" class="nav-item flex w-full items-center gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium text-library-muted transition hover:bg-library-pink hover:text-library-wine">
+          <span>▣</span><span>Baixe Livros</span>
+        </button>
+        <button data-nav="historico" class="nav-item flex w-full items-center gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium text-library-muted transition hover:bg-library-pink hover:text-library-wine">
+          <span>◷</span><span>Meu histórico</span>
+        </button>
+        <button data-nav="favoritos" class="nav-item flex w-full items-center gap-3 rounded-xl px-4 py-3 text-left text-sm font-medium text-library-muted transition hover:bg-library-pink hover:text-library-wine">
+          <span>♡</span><span>Favoritos</span>
+        </button>
+      </nav>
+
+      <div class="mt-auto border-t border-rose-100 pt-5">
+        <div class="mb-4 flex items-center gap-3 rounded-2xl bg-library-pink p-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-full bg-rose-200 text-sm font-bold text-library-wine">AS</div>
+          <div class="min-w-0">
+            <strong class="block truncate text-sm">Ana Souza</strong>
+            <span class="text-xs text-library-muted">9º A · Aluna</span>
+          </div>
+        </div>
+        <button class="flex w-full items-center gap-3 rounded-xl px-4 py-3 text-sm font-medium text-library-muted transition hover:bg-rose-50 hover:text-red-600">
+          <span>↪</span><span>Sair da conta</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="min-h-screen lg:pl-72">
+      <header class="sticky top-0 z-20 border-b border-rose-100 bg-white/90 px-5 py-4 backdrop-blur lg:px-10">
+        <div class="mx-auto flex max-w-7xl items-center gap-4">
+          <button id="openMenu" class="rounded-xl bg-library-wine px-3 py-2 text-xl text-white lg:hidden" aria-label="Abrir menu">☰</button>
+          <div class="relative hidden max-w-xl flex-1 md:block">
+            <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-library-muted">⌕</span>
+            <input id="searchInput" type="search" placeholder="Buscar livros, autores ou categorias..." class="w-full rounded-xl bg-slate-50 py-3 pl-11 pr-4 text-sm outline-none ring-library-pink transition focus:ring-4" />
+          </div>
+          <div class="ml-auto flex items-center gap-3">
+            <button class="relative rounded-xl p-2 text-library-muted transition hover:bg-library-pink" aria-label="Notificações">♧<span class="absolute right-1 top-1 h-2 w-2 rounded-full bg-library-wine"></span></button>
+            <div class="hidden text-right sm:block"><strong class="block text-sm">Ana Souza</strong><span class="text-xs text-library-muted">Área do aluno</span></div>
+            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-library-wine text-xs font-bold text-white">AS</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="mx-auto max-w-7xl space-y-10 px-5 py-8 lg:px-10">
+        <section class="relative overflow-hidden rounded-[2rem] bg-library-wine px-7 py-10 text-white shadow-soft lg:px-12 lg:py-14">
+          <div class="relative z-10 max-w-xl">
+            <span class="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-rose-100">Biblioteca Maria Quitéria</span>
+            <h1 class="mt-5 text-3xl font-black tracking-tight sm:text-5xl">Olá, Ana!</h1>
+            <p class="mt-4 max-w-md text-sm leading-6 text-rose-100 sm:text-base">Encontre uma nova história para ler hoje e continue sua jornada pelo conhecimento.</p>
+            <button class="mt-7 rounded-xl bg-white px-5 py-3 text-sm font-bold text-library-wine transition hover:bg-rose-50">Explorar catálogo →</button>
+          </div>
+          <div class="absolute -right-20 -top-28 h-80 w-80 rounded-full border border-white/20"></div>
+          <div class="absolute -bottom-48 right-24 h-96 w-96 rounded-full border border-white/20"></div>
+          <div class="absolute right-14 top-12 hidden rotate-6 text-8xl opacity-20 lg:block">📚</div>
+        </section>
+
+        <section>
+          <div class="mb-4 flex items-end justify-between gap-3">
+            <div><h2 class="text-xl font-black sm:text-2xl">Explore por categoria</h2><p class="mt-1 text-sm text-library-muted">Encontre histórias que combinam com você.</p></div>
+            <button class="hidden text-sm font-bold text-library-wine hover:underline sm:block">Ver categorias</button>
+          </div>
+          <div class="scrollbar-hidden flex gap-3 overflow-x-auto pb-2">
+            <button class="min-w-36 rounded-2xl bg-amber-100 p-5 text-left transition hover:-translate-y-1"><span class="text-2xl">🗺️</span><strong class="mt-4 block text-sm">Aventura</strong><span class="mt-1 block text-xs text-library-muted">24 livros</span></button>
+            <button class="min-w-36 rounded-2xl bg-violet-100 p-5 text-left transition hover:-translate-y-1"><span class="text-2xl">✨</span><strong class="mt-4 block text-sm">Fantasia</strong><span class="mt-1 block text-xs text-library-muted">18 livros</span></button>
+            <button class="min-w-36 rounded-2xl bg-rose-100 p-5 text-left transition hover:-translate-y-1"><span class="text-2xl">💌</span><strong class="mt-4 block text-sm">Romance</strong><span class="mt-1 block text-xs text-library-muted">31 livros</span></button>
+            <button class="min-w-36 rounded-2xl bg-slate-100 p-5 text-left transition hover:-translate-y-1"><span class="text-2xl">🔍</span><strong class="mt-4 block text-sm">Mistério</strong><span class="mt-1 block text-xs text-library-muted">16 livros</span></button>
+            <button class="min-w-36 rounded-2xl bg-sky-100 p-5 text-left transition hover:-translate-y-1"><span class="text-2xl">🧸</span><strong class="mt-4 block text-sm">Infantil</strong><span class="mt-1 block text-xs text-library-muted">42 livros</span></button>
+          </div>
+        </section>
+
+        <section>
+          <div class="mb-4 flex items-end justify-between gap-3"><div><h2 class="text-xl font-black sm:text-2xl">Sugestões para você</h2><p class="mt-1 text-sm text-library-muted">Recomendações baseadas nos seus tipos de livros favoritos.</p></div><button class="text-sm font-bold text-library-wine hover:underline">Ver todos</button></div>
+          <div id="bookGrid" class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+            <article data-search="o pequeno principe fantasia literatura" class="book-card group overflow-hidden rounded-2xl bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl"><img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=500&q=80" alt="O Pequeno Príncipe" class="h-48 w-full object-cover transition duration-500 group-hover:scale-105" /><div class="p-3"><span class="text-[10px] font-bold uppercase tracking-wide text-library-wine">Fantasia</span><h3 class="line-clamp-2 mt-1 text-sm font-bold">O Pequeno Príncipe</h3><p class="mt-1 truncate text-xs text-library-muted">Antoine de Saint-Exupéry</p></div></article>
+            <article data-search="o hobbit aventura fantasia" class="book-card group overflow-hidden rounded-2xl bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=500&q=80" alt="O Hobbit" class="h-48 w-full object-cover transition duration-500 group-hover:scale-105" /><div class="p-3"><span class="text-[10px] font-bold uppercase tracking-wide text-library-wine">Aventura</span><h3 class="line-clamp-2 mt-1 text-sm font-bold">O Hobbit</h3><p class="mt-1 truncate text-xs text-library-muted">J. R. R. Tolkien</p></div></article>
+            <article data-search="dom casmurro literatura romance" class="book-card group overflow-hidden rounded-2xl bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl"><img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=500&q=80" alt="Dom Casmurro" class="h-48 w-full object-cover transition duration-500 group-hover:scale-105" /><div class="p-3"><span class="text-[10px] font-bold uppercase tracking-wide text-library-wine">Literatura</span><h3 class="line-clamp-2 mt-1 text-sm font-bold">Dom Casmurro</h3><p class="mt-1 truncate text-xs text-library-muted">Machado de Assis</p></div></article>
+            <article data-search="viagem ao centro da terra aventura" class="book-card group overflow-hidden rounded-2xl bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=500&q=80" alt="Viagem ao Centro da Terra" class="h-48 w-full object-cover transition duration-500 group-hover:scale-105" /><div class="p-3"><span class="text-[10px] font-bold uppercase tracking-wide text-library-wine">Aventura</span><h3 class="line-clamp-2 mt-1 text-sm font-bold">Viagem ao Centro da Terra</h3><p class="mt-1 truncate text-xs text-library-muted">Júlio Verne</p></div></article>
+            <article data-search="extraordinario literatura juvenil" class="book-card group overflow-hidden rounded-2xl bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl"><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=500&q=80" alt="Extraordinário" class="h-48 w-full object-cover transition duration-500 group-hover:scale-105" /><div class="p-3"><span class="text-[10px] font-bold uppercase tracking-wide text-library-wine">Literatura</span><h3 class="line-clamp-2 mt-1 text-sm font-bold">Extraordinário</h3><p class="mt-1 truncate text-xs text-library-muted">R. J. Palacio</p></div></article>
+            <article data-search="percy jackson fantasia aventura" class="book-card group overflow-hidden rounded-2xl bg-white shadow-soft transition hover:-translate-y-1 hover:shadow-xl"><img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=500&q=80" alt="Percy Jackson" class="h-48 w-full object-cover transition duration-500 group-hover:scale-105" /><div class="p-3"><span class="text-[10px] font-bold uppercase tracking-wide text-library-wine">Fantasia</span><h3 class="line-clamp-2 mt-1 text-sm font-bold">Percy Jackson</h3><p class="mt-1 truncate text-xs text-library-muted">Rick Riordan</p></div></article>
+          </div>
+          <p id="emptySearch" class="mt-5 hidden rounded-2xl border border-dashed border-rose-200 bg-white p-6 text-center text-sm text-library-muted">Nenhum livro encontrado para essa busca.</p>
+        </section>
+
+        <section>
+          <div class="mb-4 flex items-end justify-between"><div><h2 class="text-xl font-black sm:text-2xl">Continue lendo</h2><p class="mt-1 text-sm text-library-muted">Retome seus livros em andamento.</p></div><button class="text-sm font-bold text-library-wine hover:underline">Meu histórico</button></div>
+          <div class="grid gap-4 md:grid-cols-2">
+            <article class="flex gap-4 rounded-2xl bg-white p-4 shadow-soft"><img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=240&q=80" alt="Livro em andamento" class="h-28 w-20 rounded-xl object-cover" /><div class="flex min-w-0 flex-1 flex-col justify-between"><div><span class="text-[10px] font-bold uppercase tracking-wide text-library-wine">Em andamento</span><h3 class="mt-1 font-bold">O Pequeno Príncipe</h3><p class="text-xs text-library-muted">Antoine de Saint-Exupéry</p></div><div><div class="mb-1 flex justify-between text-[10px] text-library-muted"><span>Progresso</span><span>68%</span></div><div class="h-2 rounded-full bg-rose-100"><div class="h-2 w-[68%] rounded-full bg-library-wine"></div></div></div></div></article>
+            <article class="flex gap-4 rounded-2xl bg-white p-4 shadow-soft"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=240&q=80" alt="Livro reservado" class="h-28 w-20 rounded-xl object-cover" /><div class="flex min-w-0 flex-1 flex-col justify-between"><div><span class="text-[10px] font-bold uppercase tracking-wide text-amber-600">Reservado</span><h3 class="mt-1 font-bold">O Hobbit</h3><p class="text-xs text-library-muted">J. R. R. Tolkien</p></div><button class="self-start rounded-lg bg-library-pink px-3 py-2 text-xs font-bold text-library-wine">Ver detalhes →</button></div></article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script>
+      const sidebar = document.getElementById('sidebar');
+      const backdrop = document.getElementById('backdrop');
+      const openMenu = document.getElementById('openMenu');
+      const searchInput = document.getElementById('searchInput');
+      const emptySearch = document.getElementById('emptySearch');
+
+      function closeMenu() {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+
+      openMenu?.addEventListener('click', () => {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      });
+      backdrop?.addEventListener('click', closeMenu);
+
+      document.querySelectorAll('.nav-item').forEach((item) => {
+        item.addEventListener('click', () => {
+          document.querySelectorAll('.nav-item').forEach((other) => {
+            other.classList.remove('bg-library-wine', 'text-white', 'shadow-sm');
+            other.classList.add('text-library-muted');
+          });
+          item.classList.add('bg-library-wine', 'text-white', 'shadow-sm');
+          item.classList.remove('text-library-muted');
+          closeMenu();
+        });
+      });
+
+      searchInput?.addEventListener('input', (event) => {
+        const query = event.target.value.toLowerCase().trim();
+        let visible = 0;
+        document.querySelectorAll('.book-card').forEach((card) => {
+          const matches = !query || card.dataset.search.includes(query);
+          card.classList.toggle('hidden', !matches);
+          if (matches) visible += 1;
+        });
+        emptySearch.classList.toggle('hidden', visible > 0);
+      });
+    </script>
+  </body>
+</html>

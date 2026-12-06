@@ -1,0 +1,4602 @@
+{
+  "summary": {
+    "total_authors": 509,
+    "without_photo": 459,
+    "with_candidate": 53,
+    "review": 10,
+    "not_found": 7,
+    "errors": 399
+  },
+  "records": [
+    {
+      "authorId": "maria-julia-paes-de-silva",
+      "authorName": "Maria Julia Paes de Silva",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Alma_infantil_%281912%29.djvu/page1-960px-Alma_infantil_%281912%29.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Alma_infantil_(1912).djvu",
+      "license": "Public domain",
+      "confidence": 0.4,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "roberto-shinyashiki",
+      "authorName": "Roberto Shinyashiki",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Roberto_Shinyashiki.jpg/960px-Roberto_Shinyashiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Roberto_Shinyashiki.jpg",
+      "license": "CC BY-SA 3.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "oliver-wendell-holmes-sr",
+      "authorName": "Oliver Wendell Holmes Sr.",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Oliver_Wendell_Holmes_Sr_c1889.jpg/960px-Oliver_Wendell_Holmes_Sr_c1889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Oliver_Wendell_Holmes_Sr_c1889.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "charles-chaplin",
+      "authorName": "Charles Chaplin",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Charles_Josuah_Chaplin_Liebesgr%C3%BC%C3%9Fe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Charles_Josuah_Chaplin_Liebesgr%C3%BC%C3%9Fe.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "stubby-currence",
+      "authorName": "Stubby Currence",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "not_found",
+      "reason": "Nenhum arquivo elegível encontrado."
+    },
+    {
+      "authorId": "d-elhers",
+      "authorName": "D. Elhers",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Victory_Corps%E2%80%99_Elhers_Cup_participants_tackle_an_obstacle_course_on_their_third_day_%287834894%29.jpg/960px-Victory_Corps%E2%80%99_Elhers_Cup_participants_tackle_an_obstacle_course_on_their_third_day_%287834894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Victory_Corps%E2%80%99_Elhers_Cup_participants_tackle_an_obstacle_course_on_their_third_day_(7834894).jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "fernando-teixeira-de-andrade",
+      "authorName": "Fernando Teixeira de Andrade",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Fernando_Henrique_Cardoso_-_M%C3%A1rio_Covas_-_Jos%C3%A9_Roberto_Magalh%C3%A3es_Teixeira_%281994%29.jpg/960px-Fernando_Henrique_Cardoso_-_M%C3%A1rio_Covas_-_Jos%C3%A9_Roberto_Magalh%C3%A3es_Teixeira_%281994%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Fernando_Henrique_Cardoso_-_M%C3%A1rio_Covas_-_Jos%C3%A9_Roberto_Magalh%C3%A3es_Teixeira_(1994).jpg",
+      "license": "Public domain",
+      "confidence": 0.783,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "toquinho-e-mutinho",
+      "authorName": "Toquinho e Mutinho",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "not_found",
+      "reason": "Nenhum arquivo elegível encontrado."
+    },
+    {
+      "authorId": "leticia-lanz-geraldo-eustaquio-de-souza",
+      "authorName": "Letícia Lanz (Geraldo Eustáquio de Souza)",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "not_found",
+      "reason": "Nenhum arquivo elegível encontrado."
+    },
+    {
+      "authorId": "nemo-nox",
+      "authorName": "Nemo Nox",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sermones._-_btv1b10038508t_%28024_of_256%29.jpg/960px-Sermones._-_btv1b10038508t_%28024_of_256%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Sermones._-_btv1b10038508t_(024_of_256).jpg",
+      "license": "Public domain",
+      "confidence": 0.55,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "myrtes-mathias",
+      "authorName": "Myrtes Mathias",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Boiste_-_Dictionnaire_universel%2C_1812%2C_G-Z.djvu/page1-960px-Boiste_-_Dictionnaire_universel%2C_1812%2C_G-Z.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Boiste_-_Dictionnaire_universel,_1812,_G-Z.djvu",
+      "license": "Public domain",
+      "confidence": 0.35,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "lilian-tonet",
+      "authorName": "Lilian Tonet",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "not_found",
+      "reason": "Nenhum arquivo elegível encontrado."
+    },
+    {
+      "authorId": "waldemar-valle-martins",
+      "authorName": "Waldemar Valle Martins",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "not_found",
+      "reason": "Nenhum arquivo elegível encontrado."
+    },
+    {
+      "authorId": "sarah-westphal",
+      "authorName": "Sarah Westphal",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Westphal%2C_Bernd-0246.jpg/960px-Westphal%2C_Bernd-0246.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Westphal,_Bernd-0246.jpg",
+      "license": "CC BY 3.0",
+      "confidence": 0.675,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "garth-henrichs",
+      "authorName": "Garth Henrichs",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/The_collected_works_of_Henrik_Ibsen_%28Heinemann_Volume_3%29.djvu/page1-960px-The_collected_works_of_Henrik_Ibsen_%28Heinemann_Volume_3%29.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:The_collected_works_of_Henrik_Ibsen_(Heinemann_Volume_3).djvu",
+      "license": "Public domain",
+      "confidence": 0.35,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "paulo-roberto-gaefke",
+      "authorName": "Paulo Roberto Gaefke",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "not_found",
+      "reason": "Nenhum arquivo elegível encontrado."
+    },
+    {
+      "authorId": "maurice-switzer",
+      "authorName": "Maurice Switzer",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jo-cooke",
+      "authorName": "Jo. Cooke",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/A_Genealogy_of_Families_Bearing_the_Name_Cooke%2C_or_Cook.djvu/page1-960px-A_Genealogy_of_Families_Bearing_the_Name_Cooke%2C_or_Cook.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:A_Genealogy_of_Families_Bearing_the_Name_Cooke,_or_Cook.djvu",
+      "license": "Public domain",
+      "confidence": 0.675,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "cynthia-kersey",
+      "authorName": "Cynthia Kersey",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "not_found",
+      "reason": "Nenhum arquivo elegível encontrado."
+    },
+    {
+      "authorId": "a-a-milne",
+      "authorName": "A.A. Milne",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "a-familia-addams",
+      "authorName": "A Família Addams",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Addams_Family_main_cast_1964.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Addams_Family_main_cast_1964.JPG",
+      "license": "Public domain",
+      "confidence": 0.675,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "a-w-tozer",
+      "authorName": "A. W. Tozer",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "aaron-beck",
+      "authorName": "Aaron Beck",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "abbi-glines",
+      "authorName": "Abbi Glines",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "abilio-diniz",
+      "authorName": "Abilio Diniz",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Laudo_Natel_-_Valentim_Diniz_-_Abilio_Diniz_%281972%29.jpg/960px-Laudo_Natel_-_Valentim_Diniz_-_Abilio_Diniz_%281972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Laudo_Natel_-_Valentim_Diniz_-_Abilio_Diniz_(1972).jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "abilio-guerra-junqueiro",
+      "authorName": "Abílio Guerra Junqueiro",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "abraham-lincoln",
+      "authorName": "Abraham Lincoln",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Abraham_Lincoln_head_on_shoulders_photo_portrait.jpg/960px-Abraham_Lincoln_head_on_shoulders_photo_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_head_on_shoulders_photo_portrait.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "abraham-maslow",
+      "authorName": "Abraham Maslow",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Photo_of_Abraham_Harold_Maslow_by_William_Carter_%28cropped%29.jpg/960px-Photo_of_Abraham_Harold_Maslow_by_William_Carter_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Photo_of_Abraham_Harold_Maslow_by_William_Carter_(cropped).jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adam-grant",
+      "authorName": "Adam Grant",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Adam_Grant_%40_SXSW_2017_%2832594725794%29.jpg/960px-Adam_Grant_%40_SXSW_2017_%2832594725794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Adam_Grant_%40_SXSW_2017_(32594725794).jpg",
+      "license": "CC BY-SA 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adam-mckay",
+      "authorName": "Adam McKay",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Adam_McKay_%28cropped%29.jpg/960px-Adam_McKay_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Adam_McKay_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adam-rutherford",
+      "authorName": "Adam Rutherford",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Adam_Rutherford_QED_01.jpg/960px-Adam_Rutherford_QED_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Adam_Rutherford_QED_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adam-smith",
+      "authorName": "Adam Smith",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Adam_Smith_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Adam_Smith_2024.png",
+      "license": "CC BY 3.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adelia-prado",
+      "authorName": "Adélia Prado",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mesmo_a_experi%C3%AAncia_suprema_do_amor_n%C3%A3o_foge_%C3%A0_sina_do_que_nos_concerne%2C_luz_e_sombra%2C_gozo_e_dor_-_Ad%C3%A9lia_Prado%2C_1935-.svg/960px-Mesmo_a_experi%C3%AAncia_suprema_do_amor_n%C3%A3o_foge_%C3%A0_sina_do_que_nos_concerne%2C_luz_e_sombra%2C_gozo_e_dor_-_Ad%C3%A9lia_Prado%2C_1935-.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Mesmo_a_experi%C3%AAncia_suprema_do_amor_n%C3%A3o_foge_%C3%A0_sina_do_que_nos_concerne,_luz_e_sombra,_gozo_e_dor_-_Ad%C3%A9lia_Prado,_1935-.svg",
+      "license": "CC BY-SA 3.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adlai-stevenson",
+      "authorName": "Adlai Stevenson",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Adlai_E._Stevenson_LCCN93511636_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Adlai_E._Stevenson_LCCN93511636_(cropped).jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adolf-hitler",
+      "authorName": "Adolf Hitler",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Bundesarchiv_Bild_121-0723%2C_Marburg-Drau%2C_Adolf_Hitler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_121-0723,_Marburg-Drau,_Adolf_Hitler.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adoniran-barbosa",
+      "authorName": "Adoniran Barbosa",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Adoniran_Barbosa_%282308406534%29.jpg/960px-Adoniran_Barbosa_%282308406534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Adoniran_Barbosa_(2308406534).jpg",
+      "license": "CC BY 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adonis",
+      "authorName": "Adonis",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Adonis_1859_sv7356.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Adonis_1859_sv7356.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adoraveis-mulheres",
+      "authorName": "Adoráveis Mulheres",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Greta_Gerwig%2C_Saoirse_Ronan.jpg/960px-Greta_Gerwig%2C_Saoirse_Ronan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Greta_Gerwig,_Saoirse_Ronan.jpg",
+      "license": "CC BY 2.0",
+      "confidence": 0.35,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "adriana-lisboa",
+      "authorName": "Adriana Lisboa",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/02628_Adriana_Lisboa.jpg/960px-02628_Adriana_Lisboa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:02628_Adriana_Lisboa.jpg",
+      "license": "CC BY-SA 4.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "babi-dewet",
+      "authorName": "Babi Dewet",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "baden-powell",
+      "authorName": "Baden Powell",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "baekhyun",
+      "authorName": "Baekhyun",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Baekhyun_during_the_Exo_Planet_4_%E2%80%93_Elyxion_concert_on_August_2018.png/960px-Baekhyun_during_the_Exo_Planet_4_%E2%80%93_Elyxion_concert_on_August_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Baekhyun_during_the_Exo_Planet_4_%E2%80%93_Elyxion_concert_on_August_2018.png",
+      "license": "CC BY 4.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "bakunin",
+      "authorName": "Bakunin",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Bakunin_Nadar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bakunin_Nadar.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "baltasar-gracian-y-morales",
+      "authorName": "Baltasar Gracián y Morales",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "barack-obama",
+      "authorName": "Barack Obama",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "barao-de-itarare",
+      "authorName": "Barão de Itararé",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "barao-de-montesquieu",
+      "authorName": "Barão de Montesquieu",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "baruch-spinoza",
+      "authorName": "Baruch Spinoza",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "bates-motel",
+      "authorName": "Bates Motel",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "belchior",
+      "authorName": "Belchior",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ben-shapiro",
+      "authorName": "Ben Shapiro",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ben_Shapiro_%2842864830152%29_cropped.jpg/960px-Ben_Shapiro_%2842864830152%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Ben_Shapiro_(42864830152)_cropped.jpg",
+      "license": "CC BY-SA 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "benedetto-croce",
+      "authorName": "Benedetto Croce",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "benito-galdos",
+      "authorName": "Benito Galdós",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Benito_P%C3%A9rez_Gald%C3%B3s_1915_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Benito_P%C3%A9rez_Gald%C3%B3s_1915_(cropped).jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "benito-mussolini",
+      "authorName": "Benito Mussolini",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Benito_Mussolini_PSI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Benito_Mussolini_PSI.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "benjamin-alire-saenz",
+      "authorName": "Benjamin Alire Sáenz",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Benjamin_Saenz_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_Saenz_2009.jpg",
+      "license": "CC BY 4.0",
+      "confidence": 0.7,
+      "status": "review",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "benjamin-constant",
+      "authorName": "Benjamin Constant",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "benjamin-disraeli",
+      "authorName": "Benjamin Disraeli",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Benjamin_Disraeli_%281804%E2%80%931881%29_cropped.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_Disraeli_(1804%E2%80%931881)_cropped.png",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "benjamin-franklin",
+      "authorName": "Benjamin Franklin",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "benjamin-graham",
+      "authorName": "Benjamin Graham",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "c-h-spurgeon",
+      "authorName": "C. H. Spurgeon",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "c-s-lewis",
+      "authorName": "C. S. Lewis",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "cacilda-becker",
+      "authorName": "Cacilda Becker",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "caetano-veloso",
+      "authorName": "Caetano Veloso",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "caio-fernando-abreu",
+      "authorName": "Caio Fernando Abreu",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "caitlin-moran",
+      "authorName": "Caitlin Moran",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "calvin-coolidge",
+      "authorName": "Calvin Coolidge",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "calvin-harris",
+      "authorName": "Calvin Harris",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "camilla-lackberg",
+      "authorName": "Camilla Läckberg",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "camille-paglia",
+      "authorName": "Camille Paglia",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "camilo-castelo-branco",
+      "authorName": "Camilo Castelo Branco",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "carl-gustav-jung",
+      "authorName": "Carl Gustav Jung",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "carl-jung",
+      "authorName": "Carl Jung",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "carl-sagan",
+      "authorName": "Carl Sagan",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "carl-sandburg",
+      "authorName": "Carl Sandburg",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "carl-von-clausewitz",
+      "authorName": "Carl Von Clausewitz",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "carla-bruni",
+      "authorName": "Carla Bruni",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "carlinhos-brown",
+      "authorName": "Carlinhos Brown",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "carlos-castaneda",
+      "authorName": "Carlos Castaneda",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "d-h-lawrence",
+      "authorName": "D. H. Lawrence",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "d-l-moody",
+      "authorName": "D. L. Moody",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "d-paulo-evaristo-arns",
+      "authorName": "D. Paulo Evaristo Arns",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "d-pedro-ii",
+      "authorName": "D. Pedro II",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "daisaku-ikeda",
+      "authorName": "Daisaku Ikeda",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "dale-carnegie",
+      "authorName": "Dale Carnegie",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "dalton-trevisan",
+      "authorName": "Dalton Trevisan",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "dan-ariely",
+      "authorName": "Dan Ariely",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "dan-brown",
+      "authorName": "Dan Brown",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "daniel-defoe",
+      "authorName": "Daniel Defoe",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "daniel-dennett",
+      "authorName": "Daniel Dennett",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "daniel-galera",
+      "authorName": "Daniel Galera",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "daniel-goleman",
+      "authorName": "Daniel Goleman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "daniel-kehlmann",
+      "authorName": "Daniel Kehlmann",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "daniel-munduruku",
+      "authorName": "Daniel Munduruku",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "daniel-pink",
+      "authorName": "Daniel Pink",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "dante-alighieri",
+      "authorName": "Dante Alighieri",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "danuza-leao",
+      "authorName": "Danuza Leão",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "darcy-ribeiro",
+      "authorName": "Darcy Ribeiro",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "dave-barry",
+      "authorName": "Dave Barry",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "e-e-cummings",
+      "authorName": "E. E. Cummings",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "earl-nightingale",
+      "authorName": "Earl Nightingale",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "eca-de-queiros",
+      "authorName": "Eça de Queirós",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "eckhart-tolle",
+      "authorName": "Eckhart Tolle",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ed-catmull",
+      "authorName": "Ed Catmull",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ed-sheeran",
+      "authorName": "Ed Sheeran",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "eddie-cantor",
+      "authorName": "Eddie Cantor",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edgar-allan-poe",
+      "authorName": "Edgar Allan Poe",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edith-wharton",
+      "authorName": "Edith Wharton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edmond-rostand",
+      "authorName": "Edmond Rostand",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edmund-burke",
+      "authorName": "Edmund Burke",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edmund-husserl",
+      "authorName": "Edmund Husserl",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edna-st-vincent-millay",
+      "authorName": "Edna St. Vincent Millay",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "eduardo-costa",
+      "authorName": "Eduardo Costa",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "eduardo-giannetti",
+      "authorName": "Eduardo Giannetti",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "eduardo-pitta",
+      "authorName": "Eduardo Pitta",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "eduardo-spohr",
+      "authorName": "Eduardo Spohr",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edward-albee",
+      "authorName": "Edward Albee",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edward-bulwer-lytton",
+      "authorName": "Edward Bulwer-Lytton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "edward-gibbon",
+      "authorName": "Edward Gibbon",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "f-scott-fitzgerald",
+      "authorName": "F. Scott Fitzgerald",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fabio-brazza",
+      "authorName": "Fabio Brazza",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fabricio-carpinejar",
+      "authorName": "Fabrício Carpinejar",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "facundo-cabral",
+      "authorName": "Facundo Cabral",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "federico-garcia-lorca",
+      "authorName": "Federico García Lorca",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "federico-moccia",
+      "authorName": "Federico Moccia",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ferdinand-porsche",
+      "authorName": "Ferdinand Porsche",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fernanda-montenegro",
+      "authorName": "Fernanda Montenegro",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fernanda-young",
+      "authorName": "Fernanda Young",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fernando-aramburu",
+      "authorName": "Fernando Aramburu",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fernando-brant",
+      "authorName": "Fernando Brant",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fernando-collor-de-mello",
+      "authorName": "Fernando Collor de Mello",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fernando-gabeira",
+      "authorName": "Fernando Gabeira",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fernando-henrique-cardoso",
+      "authorName": "Fernando Henrique Cardoso",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fernando-sabino",
+      "authorName": "Fernando Sabino",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ferreira-gullar",
+      "authorName": "Ferreira Gullar",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "fidel-castro",
+      "authorName": "Fidel Castro",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "filipe-ret",
+      "authorName": "Filipe Ret",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "g-k-chesterton",
+      "authorName": "G. K. Chesterton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gaab",
+      "authorName": "Gaab",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gabito-nunes",
+      "authorName": "Gabito Nunes",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gabriel-chalita",
+      "authorName": "Gabriel Chalita",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gabriel-garcia-marquez",
+      "authorName": "Gabriel García Márquez",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gabriel-o-pensador",
+      "authorName": "Gabriel O Pensador",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gaby-amarantos",
+      "authorName": "Gaby Amarantos",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gal-costa",
+      "authorName": "Gal Costa",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "galileu-galilei",
+      "authorName": "Galileu Galilei",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gary-chapman",
+      "authorName": "Gary Chapman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gary-keller",
+      "authorName": "Gary Keller",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gary-vaynerchuk",
+      "authorName": "Gary Vaynerchuk",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gaston-bachelard",
+      "authorName": "Gaston Bachelard",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "gayle-forman",
+      "authorName": "Gayle Forman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "georg-brandes",
+      "authorName": "Georg Brandes",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "georg-lichtenberg",
+      "authorName": "Georg Lichtenberg",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "georg-wilhelm-friedrich-hegel",
+      "authorName": "Georg Wilhelm Friedrich Hegel",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "george-bernard-shaw",
+      "authorName": "George Bernard Shaw",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "george-burns",
+      "authorName": "George Burns",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "george-carlin",
+      "authorName": "George Carlin",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "h-g-wells",
+      "authorName": "H. G. Wells",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "h-jackson-brown-jr",
+      "authorName": "H. Jackson Brown Jr",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "h-l-mencken",
+      "authorName": "H. L. Mencken",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "h-p-lovecraft",
+      "authorName": "H.P. Lovecraft",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "halsey",
+      "authorName": "Halsey",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "han-kang",
+      "authorName": "Han Kang",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "hannah-arendt",
+      "authorName": "Hannah Arendt",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "harlan-coben",
+      "authorName": "Harlan Coben",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "harriet-beecher-stowe",
+      "authorName": "Harriet Beecher Stowe",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "harry-benjamin",
+      "authorName": "Harry Benjamin",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "harry-emerson-fosdick",
+      "authorName": "Harry Emerson Fosdick",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "harry-styles",
+      "authorName": "Harry Styles",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "harry-styles-one-direction",
+      "authorName": "Harry Styles (One Direction)",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "harry-truman",
+      "authorName": "Harry Truman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "haruki-murakami",
+      "authorName": "Haruki Murakami",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "hayao-miyazaki",
+      "authorName": "Hayao Miyazaki",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "hayley-williams",
+      "authorName": "Hayley Williams",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "hector-berlioz",
+      "authorName": "Hector Berlioz",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "heinrich-boll",
+      "authorName": "Heinrich Boll",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ian-mcewan",
+      "authorName": "Ian McEwan",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ian-urbina",
+      "authorName": "Ian Urbina",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ibram-x-kendi",
+      "authorName": "Ibram X. Kendi",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "icami-tiba",
+      "authorName": "Içami Tiba",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ida-vitale",
+      "authorName": "Ida Vitale",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "idalberto-chiavenato",
+      "authorName": "Idalberto Chiavenato",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ievgueni-zamiatin",
+      "authorName": "Ievguêni Zamiátin",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ignacio-de-loyola-brandao",
+      "authorName": "Ignácio de Loyola Brandão",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ijeoma-oluo",
+      "authorName": "Ijeoma Oluo",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ilya-ehrenburg",
+      "authorName": "Ilya Ehrenburg",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "imagine-dragons",
+      "authorName": "Imagine Dragons",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "immanuel-kant",
+      "authorName": "Immanuel Kant",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "indira-gandhi",
+      "authorName": "Indira Gandhi",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ingmar-bergman",
+      "authorName": "Ingmar Bergman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "irma-dulce",
+      "authorName": "Irmã Dulce",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "isaac-asimov",
+      "authorName": "Isaac Asimov",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "isaac-newton",
+      "authorName": "Isaac Newton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "isabel-stilwell",
+      "authorName": "Isabel Stilwell",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "isabela-freitas",
+      "authorName": "Isabela Freitas",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "isadora-duncan",
+      "authorName": "Isadora Duncan",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "j-balvin",
+      "authorName": "J Balvin",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "j-d-robb",
+      "authorName": "J. D. Robb",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "j-k-rowling",
+      "authorName": "J.K. Rowling",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "j-p-morgan",
+      "authorName": "J. P. Morgan",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "j-r-r-tolkien",
+      "authorName": "J.R.R. Tolkien",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacinto-benavente",
+      "authorName": "Jacinto Benavente",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacinto-benavente-y-martinez",
+      "authorName": "Jacinto Benavente y Martinez",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jack-kerouac",
+      "authorName": "Jack Kerouac",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jack-london",
+      "authorName": "Jack London",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jack-welch",
+      "authorName": "Jack Welch",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacob-petry",
+      "authorName": "Jacob Pétry",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacqueline-carey",
+      "authorName": "Jacqueline Carey",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacqueline-woodson",
+      "authorName": "Jacqueline Woodson",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacques-bossuet",
+      "authorName": "Jacques Bossuet",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacques-lacan",
+      "authorName": "Jacques Lacan",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacques-maritain",
+      "authorName": "Jacques Maritain",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacques-prevert",
+      "authorName": "Jacques Prévert",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacques-salome",
+      "authorName": "Jacques Salomé",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jacques-yves-cousteau",
+      "authorName": "Jacques-Yves Cousteau",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "jaime-balmes",
+      "authorName": "Jaime Balmes",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "kamala-harris",
+      "authorName": "Kamala Harris",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karen-berg",
+      "authorName": "Karen Berg",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karen-dionne",
+      "authorName": "Karen Dionne",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karin-slaughter",
+      "authorName": "Karin Slaughter",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karina-buhr",
+      "authorName": "Karina Buhr",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karl-jaspers",
+      "authorName": "Karl Jaspers",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karl-kraus",
+      "authorName": "Karl Kraus",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karl-marx",
+      "authorName": "Karl Marx",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karl-ove-knausgard",
+      "authorName": "Karl Ove Knausgard",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "karol-conka",
+      "authorName": "Karol Conká",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "kate-chopin",
+      "authorName": "Kate Chopin",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "kate-morton",
+      "authorName": "Kate Morton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "katharine-hepburn",
+      "authorName": "Katharine Hepburn",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "katherine-center",
+      "authorName": "Katherine Center",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "katherine-mansfield",
+      "authorName": "Katherine Mansfield",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "katy-perry",
+      "authorName": "Katy Perry",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "kazuo-ishiguro",
+      "authorName": "Kazuo Ishiguro",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "keanu-reeves",
+      "authorName": "Keanu Reeves",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "kefera-buchmann",
+      "authorName": "Kéfera Buchmann",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "l-frank-baum",
+      "authorName": "L. Frank Baum",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lady-gaga",
+      "authorName": "Lady Gaga",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "laini-taylor",
+      "authorName": "Laini Taylor",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lair-ribeiro",
+      "authorName": "Lair Ribeiro",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lana-del-rey",
+      "authorName": "Lana Del Rey",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lao-tzu",
+      "authorName": "Lao Tzu",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "larry-page",
+      "authorName": "Larry Page",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lars-kepler",
+      "authorName": "Lars Kepler",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "laszlo-krasznahorkai",
+      "authorName": "László Krasznahorkai",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "laura-erber",
+      "authorName": "Laura Erber",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "laura-ingalls-wilder",
+      "authorName": "Laura Ingalls Wilder",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "laure-conan",
+      "authorName": "Laure Conan",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "laurell-k-hamilton",
+      "authorName": "Laurell K. Hamilton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lauren-jauregui",
+      "authorName": "Lauren Jauregui",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lauren-kate",
+      "authorName": "Lauren Kate",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lauren-oliver",
+      "authorName": "Lauren Oliver",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "laurence-j-peter",
+      "authorName": "Laurence J. Peter",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "laurence-sterne",
+      "authorName": "Laurence Sterne",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lavie-tidhar",
+      "authorName": "Lavie Tidhar",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "lawrence-krauss",
+      "authorName": "Lawrence Krauss",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "maaza-mengiste",
+      "authorName": "Maaza Mengiste",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "mabel-collins",
+      "authorName": "Mabel Collins",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "mac-miller",
+      "authorName": "Mac Miller",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "madame-de-riccoboni",
+      "authorName": "Madame de Riccoboni",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "madame-de-stael",
+      "authorName": "Madame de Staël",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "madeleine-scudery",
+      "authorName": "Madeleine Scudéry",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "madeline-miller",
+      "authorName": "Madeline Miller",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "madison-beer",
+      "authorName": "Madison Beer",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "madonna",
+      "authorName": "Madonna",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "madre-teresa-de-calcuta",
+      "authorName": "Madre Teresa de Calcutá",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "mae-west",
+      "authorName": "Mae West",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "magda-szabo",
+      "authorName": "Magda Szabó",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "maggie-nelson",
+      "authorName": "Maggie Nelson",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "maggie-o-farrell",
+      "authorName": "Maggie O'Farrell",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "maggie-stiefvater",
+      "authorName": "Maggie Stiefvater",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "malala-yousafzai",
+      "authorName": "Malala Yousafzai",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "malcolm-gladwell",
+      "authorName": "Malcolm Gladwell",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "malcolm-x",
+      "authorName": "Malcolm X",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nadezhda-mandelstam",
+      "authorName": "Nadezhda Mandelstam",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nadia-murad",
+      "authorName": "Nadia Murad",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nadine-gordimer",
+      "authorName": "Nadine Gordimer",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nancy-astor",
+      "authorName": "Nancy Astor",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nando-reis",
+      "authorName": "Nando Reis",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "naomi-klein",
+      "authorName": "Naomi Klein",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "naomi-wolf",
+      "authorName": "Naomi Wolf",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "napoleao-bonaparte",
+      "authorName": "Napoleão Bonaparte",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "napoleon-hill",
+      "authorName": "Napoleon Hill",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "natalia-borges-polesso",
+      "authorName": "Natália Borges Polesso",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "natalia-ginzburg",
+      "authorName": "Natalia Ginzburg",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nathaniel-hawthorne",
+      "authorName": "Nathaniel Hawthorne",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nawal-el-saadawi",
+      "authorName": "Nawal El Saadawi",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "neal-shusterman",
+      "authorName": "Neal Shusterman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "negra-li",
+      "authorName": "Negra Li",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "neil-degrasse-tyson",
+      "authorName": "Neil deGrasse Tyson",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "neil-gaiman",
+      "authorName": "Neil Gaiman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nelida-pinon",
+      "authorName": "Nélida Piñon",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nella-larsen",
+      "authorName": "Nella Larsen",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "nelson-cavaquinho",
+      "authorName": "Nelson Cavaquinho",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "o-pequeno-principe",
+      "authorName": "O Pequeno Príncipe",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "o-retorno-de-mary-poppins",
+      "authorName": "O Retorno de Mary Poppins",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ocean-vuong",
+      "authorName": "Ocean Vuong",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "octavia-e-butler",
+      "authorName": "Octavia E. Butler",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "octavio-paz",
+      "authorName": "Octavio Paz",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "olavo-bilac",
+      "authorName": "Olavo Bilac",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "olavo-de-carvalho",
+      "authorName": "Olavo de Carvalho",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "olga-tokarczuk",
+      "authorName": "Olga Tokarczuk",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "oliver-cromwell",
+      "authorName": "Oliver Cromwell",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "oliver-jeffers",
+      "authorName": "Oliver Jeffers",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "oliver-sacks",
+      "authorName": "Oliver Sacks",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "oliver-wendell-holmes",
+      "authorName": "Oliver Wendell Holmes",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "omar-khayyam",
+      "authorName": "Omar Khayyám",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "oprah-winfrey",
+      "authorName": "Oprah Winfrey",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "orange-is-the-new-black",
+      "authorName": "Orange Is The New Black",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "orhan-pamuk",
+      "authorName": "Orhan Pamuk",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "orison-swett-marden",
+      "authorName": "Orison Swett Marden",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "orson-scott-card",
+      "authorName": "Orson Scott Card",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Orson_Scott_Card_-_2007_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Orson_Scott_Card_-_2007_(crop).jpg",
+      "license": "CC BY 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "orson-welles",
+      "authorName": "Orson Welles",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Anthony-Perkins-Orson-Welles-The-Trial-Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Anthony-Perkins-Orson-Welles-The-Trial-Set.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "pabllo-vittar",
+      "authorName": "Pabllo Vittar",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pabllo_Vittar_-_TVZ_2023_%281%29.png/960px-Pabllo_Vittar_-_TVZ_2023_%281%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pabllo_Vittar_-_TVZ_2023_(1).png",
+      "license": "CC BY 3.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "pablo-d-ors",
+      "authorName": "Pablo d'Ors",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pablo_d%27Ors_-_Festivaletteratura_2012.JPG/960px-Pablo_d%27Ors_-_Festivaletteratura_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pablo_d%27Ors_-_Festivaletteratura_2012.JPG",
+      "license": "CC BY-SA 3.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "pablo-neruda",
+      "authorName": "Pablo Neruda",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/BNCL_-_Sal%C3%B3n_Pablo_Neruda.jpg/960px-BNCL_-_Sal%C3%B3n_Pablo_Neruda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:BNCL_-_Sal%C3%B3n_Pablo_Neruda.jpg",
+      "license": "CC BY-SA 4.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "pablo-picasso",
+      "authorName": "Pablo Picasso",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%28Castres%29_Masque_de_Picasso_par_Pablo_Gargallo_-_Mus%C3%A9e_Goya.jpg/960px-%28Castres%29_Masque_de_Picasso_par_Pablo_Gargallo_-_Mus%C3%A9e_Goya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:(Castres)_Masque_de_Picasso_par_Pablo_Gargallo_-_Mus%C3%A9e_Goya.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "padre-antonio-vieira",
+      "authorName": "Padre Antônio Vieira",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Os_serm%C3%B5es_do_padre_Ant%C3%B4nio_Vieira_.JPG/960px-Os_serm%C3%B5es_do_padre_Ant%C3%B4nio_Vieira_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Os_serm%C3%B5es_do_padre_Ant%C3%B4nio_Vieira_.JPG",
+      "license": "CC BY 3.0 br",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "padre-fabio-de-melo",
+      "authorName": "Padre Fábio de Melo",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2014-08-12_show_com_o_Padre_F%C3%A1bio_de_Melo%2C_07.jpg/960px-2014-08-12_show_com_o_Padre_F%C3%A1bio_de_Melo%2C_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:2014-08-12_show_com_o_Padre_F%C3%A1bio_de_Melo,_07.jpg",
+      "license": "CC BY 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "padre-jose-de-anchieta",
+      "authorName": "Padre José de Anchieta",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Benedito_Calixto_de_Jesus_-_Retrato_do_Padre_Jos%C3%A9_de_Anchieta%2C_Acervo_do_Museu_Paulista_da_USP.jpg/960px-Benedito_Calixto_de_Jesus_-_Retrato_do_Padre_Jos%C3%A9_de_Anchieta%2C_Acervo_do_Museu_Paulista_da_USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Benedito_Calixto_de_Jesus_-_Retrato_do_Padre_Jos%C3%A9_de_Anchieta,_Acervo_do_Museu_Paulista_da_USP.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "padre-marcelo-rossi",
+      "authorName": "Padre Marcelo Rossi",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Padre_Marcelo_Rossi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Padre_Marcelo_Rossi.jpg",
+      "license": "CC BY 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "padre-zezinho",
+      "authorName": "Padre Zezinho",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Padre_Zezinho_01.jpg/960px-Padre_Zezinho_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Padre_Zezinho_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "pagu",
+      "authorName": "Pagu",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bloco_Pagu_-_Av._S%C3%A3o_Lu%C3%ADs_-_Centro2.jpg/960px-Bloco_Pagu_-_Av._S%C3%A3o_Lu%C3%ADs_-_Centro2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bloco_Pagu_-_Av._S%C3%A3o_Lu%C3%ADs_-_Centro2.jpg",
+      "license": "CC BY-SA 4.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "paolo-giordano",
+      "authorName": "Paolo Giordano",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Paolo_Giordano_-_Festivaletteratura_2008.jpg/960px-Paolo_Giordano_-_Festivaletteratura_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Paolo_Giordano_-_Festivaletteratura_2008.jpg",
+      "license": "CC BY-SA 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "paolo-mantegazza",
+      "authorName": "Paolo Mantegazza",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/No_banquete_da_vida_a_amizade_%C3%A9_o_p%C3%A3o%2C_e_o_amor_%C3%A9_o_vinho_-_Paolo_Mantegazza%2C_1831-1910.svg/960px-No_banquete_da_vida_a_amizade_%C3%A9_o_p%C3%A3o%2C_e_o_amor_%C3%A9_o_vinho_-_Paolo_Mantegazza%2C_1831-1910.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:No_banquete_da_vida_a_amizade_%C3%A9_o_p%C3%A3o,_e_o_amor_%C3%A9_o_vinho_-_Paolo_Mantegazza,_1831-1910.svg",
+      "license": "CC BY-SA 3.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "papa-bento-xvi",
+      "authorName": "Papa Bento XVI",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pope_Benedict_XVI_-_Papa_Bento_XVI_-_Paus_Benedictus_16_-_Lisboa_Lissabon_2010_Creative_Commons_%284646147868%29.jpg/960px-Pope_Benedict_XVI_-_Papa_Bento_XVI_-_Paus_Benedictus_16_-_Lisboa_Lissabon_2010_Creative_Commons_%284646147868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pope_Benedict_XVI_-_Papa_Bento_XVI_-_Paus_Benedictus_16_-_Lisboa_Lissabon_2010_Creative_Commons_(4646147868).jpg",
+      "license": "CC BY 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "papa-francisco",
+      "authorName": "Papa Francisco",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Despedida_a_S.S._Papa_Francisco_-_24472449594.jpg/960px-Despedida_a_S.S._Papa_Francisco_-_24472449594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Despedida_a_S.S._Papa_Francisco_-_24472449594.jpg",
+      "license": "CC BY 2.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "papa-joao-paulo-ii",
+      "authorName": "Papa João Paulo II",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Funchal_%28Madeira%2C_Portugal%29%2C_S%C3%A9_Catedral_do_Funchal%2C_Est%C3%A1tua_do_Papa_Jo%C3%A3o_Paulo_II_--_2025_--_1071.jpg/960px-Funchal_%28Madeira%2C_Portugal%29%2C_S%C3%A9_Catedral_do_Funchal%2C_Est%C3%A1tua_do_Papa_Jo%C3%A3o_Paulo_II_--_2025_--_1071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_S%C3%A9_Catedral_do_Funchal,_Est%C3%A1tua_do_Papa_Jo%C3%A3o_Paulo_II_--_2025_--_1071.jpg",
+      "license": "CC BY-SA 4.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "papa-joao-xxiii",
+      "authorName": "Papa João XXIII",
+      "candidateUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Est%C3%A1tua_Papa_Jo%C3%A3o_XXIII_-_Linhares_1.jpg/960px-Est%C3%A1tua_Papa_Jo%C3%A3o_XXIII_-_Linhares_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_Papa_Jo%C3%A3o_XXIII_-_Linhares_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "papa-pio-xii",
+      "authorName": "Papa Pio XII",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Papa_Pio_XII_Eugenio_Pacelli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Papa_Pio_XII_Eugenio_Pacelli.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "paramahansa-yogananda",
+      "authorName": "Paramahansa Yogananda",
+      "candidateUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Paramahansa_Yogananda_Standard_Pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Paramahansa_Yogananda_Standard_Pose.jpg",
+      "license": "Public domain",
+      "confidence": 0.99,
+      "status": "candidate",
+      "reason": "Resultado elegível; confirmar visualmente a identidade antes de aplicar."
+    },
+    {
+      "authorId": "paris-hilton",
+      "authorName": "Paris Hilton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "patativa-do-assare",
+      "authorName": "Patativa do Assaré",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "quentin-tarantino",
+      "authorName": "Quentin Tarantino",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "querido-john",
+      "authorName": "Querido John",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "quintiliano",
+      "authorName": "Quintiliano",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "r-c-sproul",
+      "authorName": "R. C. Sproul",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "rabindranath-tagore",
+      "authorName": "Rabindranath Tagore",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "rachel-de-queiroz",
+      "authorName": "Rachel de Queiroz",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "rachel-hawkins",
+      "authorName": "Rachel Hawkins",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "rafael-vitti",
+      "authorName": "Rafael Vitti",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "raimundo-correia",
+      "authorName": "Raimundo Correia",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "rainer-maria-rilke",
+      "authorName": "Rainer Maria Rilke",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ralph-ellison",
+      "authorName": "Ralph Ellison",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ralph-waldo-emerson",
+      "authorName": "Ralph Waldo Emerson",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ramana-maharshi",
+      "authorName": "Ramana Maharshi",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "randall-munroe",
+      "authorName": "Randall Munroe",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ransom-riggs",
+      "authorName": "Ransom Riggs",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "rashid",
+      "authorName": "Rashid",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "raul-seixas",
+      "authorName": "Raul Seixas",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ray-bradbury",
+      "authorName": "Ray Bradbury",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ray-dalio",
+      "authorName": "Ray Dalio",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "raymond-aron",
+      "authorName": "Raymond Aron",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "raymond-chandler",
+      "authorName": "Raymond Chandler",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "raymond-queneau",
+      "authorName": "Raymond Queneau",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "reed-farrel-coleman",
+      "authorName": "Reed Farrel Coleman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "sabotage",
+      "authorName": "Sabotage",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "sacha-guitry",
+      "authorName": "Sacha Guitry",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "saint-jonh-perse",
+      "authorName": "Saint-Jonh Perse",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "salazar",
+      "authorName": "Salazar",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "salman-rushdie",
+      "authorName": "Salman Rushdie",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "salvador-dali",
+      "authorName": "Salvador Dalí",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "salvador-espriu",
+      "authorName": "Salvador Espriu",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "sam-harris",
+      "authorName": "Sam Harris",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "sam-smith",
+      "authorName": "Sam Smith",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "sam-walton",
+      "authorName": "Sam Walton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "samael-aun-weor",
+      "authorName": "Samael Aun Weor",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "samantha-power",
+      "authorName": "Samantha Power",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "samuel-butler",
+      "authorName": "Samuel Butler",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "samuel-goldwyn",
+      "authorName": "Samuel Goldwyn",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "samuel-johnson",
+      "authorName": "Samuel Johnson",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "sandy-e-junior",
+      "authorName": "Sandy e Junior",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "sandy-leah",
+      "authorName": "Sandy Leah",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "santa-tereza-d-avila",
+      "authorName": "Santa Tereza D'Ávila",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "sao-francisco-de-assis",
+      "authorName": "São Francisco de Assis",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "t-d-jakes",
+      "authorName": "T. D. Jakes",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "t-s-eliot",
+      "authorName": "T. S. Eliot",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ta-nehisi-coates",
+      "authorName": "Ta-Nehisi Coates",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tabata-amaral",
+      "authorName": "Tabata Amaral",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tacito",
+      "authorName": "Tácito",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "tahereh-mafi",
+      "authorName": "Tahereh Mafi",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tahir-shah",
+      "authorName": "Tahir Shah",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tales-de-mileto",
+      "authorName": "Tales de Mileto",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tallulah-bankhead",
+      "authorName": "Tallulah Bankhead",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tamsyn-muir",
+      "authorName": "Tamsyn Muir",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tarsila-do-amaral",
+      "authorName": "Tarsila do Amaral",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tayari-jones",
+      "authorName": "Tayari Jones",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "taylor-swift",
+      "authorName": "Taylor Swift",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ted-chiang",
+      "authorName": "Ted Chiang",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "tennessee-williams",
+      "authorName": "Tennessee Williams",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "teofilo-folengo",
+      "authorName": "Teofilo Folengo",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "terencio",
+      "authorName": "Terêncio",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "teresa-de-la-parra",
+      "authorName": "Teresa de la Parra",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "terry-brooks",
+      "authorName": "Terry Brooks",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "terry-eagleton",
+      "authorName": "Terry Eagleton",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "ugo-foscolo",
+      "authorName": "Ugo Foscolo",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "umberto-eco",
+      "authorName": "Umberto Eco",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ursula-k-le-guin",
+      "authorName": "Ursula K. Le Guin",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "usain-bolt",
+      "authorName": "Usain Bolt",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "v-e-schwab",
+      "authorName": "V. E. Schwab",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "valesca-popozuda",
+      "authorName": "Valesca Popozuda",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "vanessa-da-mata",
+      "authorName": "Vanessa da Mata",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "vergilio-ferreira",
+      "authorName": "Vergílio Ferreira",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "veronica-roth",
+      "authorName": "Veronica Roth",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "victor-serge",
+      "authorName": "Victor Serge",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "viktor-e-frankl",
+      "authorName": "Viktor E. Frankl",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "viktor-frankl",
+      "authorName": "Viktor Frankl",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "vin-diesel",
+      "authorName": "Vin Diesel",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "vince-lombardi",
+      "authorName": "Vince Lombardi",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "vincent-van-gogh",
+      "authorName": "Vincent van Gogh",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "virginia-woolf",
+      "authorName": "Virginia Woolf",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "virginie-despentes",
+      "authorName": "Virginie Despentes",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "vitaliano-brancati",
+      "authorName": "Vitaliano Brancati",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "vitor-kley",
+      "authorName": "Vitor Kley",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "vittorio-alfieri",
+      "authorName": "Vittorio Alfieri",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "vivian-gornick",
+      "authorName": "Vivian Gornick",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "viviane-mose",
+      "authorName": "Viviane Mosé",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "w-c-fields",
+      "authorName": "W. C. Fields",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "w-somerset-maugham",
+      "authorName": "W. Somerset Maugham",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "walt-disney",
+      "authorName": "Walt Disney",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "walt-whitman",
+      "authorName": "Walt Whitman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "walter-isaacson",
+      "authorName": "Walter Isaacson",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "walter-pater",
+      "authorName": "Walter Pater",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "walter-riso",
+      "authorName": "Walter Riso",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "walter-scott",
+      "authorName": "Walter Scott",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "warren-berger",
+      "authorName": "Warren Berger",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "warren-buffett",
+      "authorName": "Warren Buffett",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "washington-irving",
+      "authorName": "Washington Irving",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "wassily-kandinsky",
+      "authorName": "Wassily Kandinsky",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "wesley-safadao",
+      "authorName": "Wesley Safadão",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "wifi-ralph-quebrando-a-internet",
+      "authorName": "WiFi Ralph: Quebrando a Internet",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "wilhelm-leibniz",
+      "authorName": "Wilhelm Leibniz",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "will-durant",
+      "authorName": "Will Durant",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "will-smith",
+      "authorName": "Will Smith",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "willa-cather",
+      "authorName": "Willa Cather",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "william-blake",
+      "authorName": "William Blake",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "william-butler-yeats",
+      "authorName": "William Butler Yeats",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "xavier-de-maistre",
+      "authorName": "Xavier de Maistre",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "xenia-franca",
+      "authorName": "Xênia França",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "xenofonte",
+      "authorName": "Xenofonte",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "xico-sa",
+      "authorName": "Xico Sá",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "xxxtentacion",
+      "authorName": "XXXTentacion",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "yoko-ono",
+      "authorName": "Yoko Ono",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "yukio-mishima",
+      "authorName": "Yukio Mishima",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "yuval-noah-harari",
+      "authorName": "Yuval Noah Harari",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zadie-smith",
+      "authorName": "Zadie Smith",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zaha-hadid",
+      "authorName": "Zaha Hadid",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zainab-salbi",
+      "authorName": "Zainab Salbi",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zayn-malik",
+      "authorName": "Zayn Malik",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "ze-ramalho",
+      "authorName": "Zé Ramalho",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zeca-baleiro",
+      "authorName": "Zeca Baleiro",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zeca-pagodinho",
+      "authorName": "Zeca Pagodinho",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "zelia-duncan",
+      "authorName": "Zélia Duncan",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zelia-gattai",
+      "authorName": "Zélia Gattai",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "zibia-gasparetto",
+      "authorName": "Zíbia Gasparetto",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zig-ziglar",
+      "authorName": "Zig Ziglar",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "zilda-arns-neumann",
+      "authorName": "Zilda Arns Neumann",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "ziraldo",
+      "authorName": "Ziraldo",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "zsa-zsa-gabor",
+      "authorName": "Zsa Zsa Gabor",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "authorId": "zuenir-ventura",
+      "authorName": "Zuenir Ventura",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "authorId": "zygmunt-bauman",
+      "authorName": "Zygmunt Bauman",
+      "candidateUrl": null,
+      "sourcePageUrl": null,
+      "license": null,
+      "confidence": 0.0,
+      "status": "error",
+      "reason": "Falha na API: HTTP Error 429: Too Many Requests"
+    }
+  ]
+}

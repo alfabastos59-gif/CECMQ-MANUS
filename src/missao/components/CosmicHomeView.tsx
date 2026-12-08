@@ -183,6 +183,16 @@ export const CosmicHomeView: React.FC<CosmicHomeViewProps> = ({
     <div
       className="relative w-full min-h-screen flex flex-col justify-between items-center bg-[#030933] select-none overflow-x-hidden box-border px-1 sm:px-2 pt-1 pb-[max(5.5rem,env(safe-area-inset-bottom))]"
     >
+      <button
+        type="button"
+        onClick={() => onNavigate("ranking")}
+        className="absolute right-3 top-3 z-40 inline-flex items-center gap-2 rounded-2xl border-2 border-amber-300/80 bg-gradient-to-r from-amber-400 via-yellow-300 to-orange-400 px-4 py-2.5 text-slate-950 shadow-[0_0_24px_rgba(251,191,36,0.65)] transition hover:scale-105 hover:from-amber-300 hover:to-yellow-300 focus:outline-none focus:ring-4 focus:ring-amber-200/60 active:scale-95 sm:right-6 sm:top-5 sm:px-5 sm:py-3"
+        aria-label="Abrir Ranking da Missão Quitério"
+      >
+        <Trophy className="h-5 w-5 text-amber-950 sm:h-6 sm:w-6" />
+        <span className="font-['Baloo_2'] text-sm font-black sm:text-base">Ranking</span>
+        <span className="hidden text-[10px] font-extrabold uppercase tracking-wider text-amber-950/70 sm:inline">Ver classificação</span>
+      </button>
       {/* ======================================================================= */}
       {/* MAPA DO JOGO RESPONSIVO (Com pan horizontal interno no mobile sem rolar a página) */}
       {/* ======================================================================= */}

@@ -185,7 +185,10 @@ export default function App() {
   const [authModalKey, setAuthModalKey] = useState(0);
 
   // UI state
-  const [activeTab, setActiveTab] = useState<ActiveTab>('inicio');
+  const [activeTab, setActiveTab] = useState<ActiveTab>(() => {
+    if (typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('livro')) return 'dados_publicos';
+    return 'inicio';
+  });
   const [selectedBook, setSelectedBook] = useState<Book | null>(null);
   const [isDicaOpen, setIsDicaOpen] = useState(false);
   const [isLoanModalOpen, setIsLoanModalOpen] = useState(false);

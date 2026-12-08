@@ -101,6 +101,27 @@ export function AdminPublicCatalogView() {
     setMessage('Capa personalizada removida. A imagem original do catálogo será exibida novamente.');
   };
 
+  const useCatalogThumbnail = (record: any) => {
+    const key = getPublicCatalogRecordKey(record);
+    const thumbnail = String(record?.imagem_capa_publica || '').trim();
+    if (!thumbnail) {
+      setError('Este registro não possui uma miniatura cadastrada no catálogo.');
+      return;
+    }
+    try {
+      const parsed = new URL(thumbnail);
+      if (!['http:', 'https:'].includes(parsed.protocol)) throw new Error();
+      const next = { ...overrides, [key]: thumbnail };
+      savePublicCatalogImageOverrides(next);
+      setOverrides(next);
+      setImageUrlDrafts((current) => ({ ...current, [key]: thumbnail }));
+      setMessage(`Miniatura do catálogo aplicada: ${record.titulo_inferido_do_slug || 'livro selecionado'}.`);
+      setError('');
+    } catch {
+      setError('A miniatura cadastrada possui uma URL inválida.');
+    }
+  };
+
   const saveImageUrl = (record: any) => {
     const key = getPublicCatalogRecordKey(record);
     const rawValue = (imageUrlDrafts[key] || '').trim();
@@ -214,7 +235,7 @@ export function AdminPublicCatalogView() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.16em] text-cyan-300"><ImagePlus className="h-3.5 w-3.5" /> Acervo digital público</div>
             <h2 className={`mt-3 text-xl font-black ${heading}`}>Gerenciar capas do Baixe Livros</h2>
-            <p className={`mt-2 max-w-3xl text-sm leading-6 ${muted}`}>Pesquise um título, envie uma capa ou cole o link direto da imagem. A imagem original do catálogo não é sobrescrita: a personalização fica associada somente a este registro neste navegador.</p>
+            <p className={`mt-2 max-w-3xl text-sm leading-6 ${muted}`}>Pesquise um título, use <strong>Buscar miniatura</strong>, envie uma nova capa ou cole o link direto da imagem. A imagem original do catálogo não é sobrescrita: a personalização fica associada somente a este registro neste navegador.</p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <div className="rounded-xl border border-emerald-400/20 bg-emerald-400/10 px-4 py-3 text-xs text-emerald-200"><strong>{Object.keys(overrides).length}</strong> capa(s) personalizada(s)</div>
@@ -258,11 +279,12 @@ export function AdminPublicCatalogView() {
                   {customImage && <span className="mt-2 inline-flex rounded-full bg-emerald-400/15 px-2 py-1 text-[10px] font-bold text-emerald-300">Capa personalizada</span>}
                 </div>
               </div>
-              <div className={`flex items-center gap-2 border-t p-3 ${darkSurface ? 'border-[#163650]' : 'border-slate-200'}`}>
+              <div className={`flex flex-wrap items-center gap-2 border-t p-3 ${darkSurface ? 'border-[#163650]' : 'border-slate-200'}`}>
                 <label className="inline-flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-lg bg-cyan-500 px-3 py-2 text-xs font-extrabold text-slate-950 transition hover:bg-cyan-400">
                   <Upload className="h-3.5 w-3.5" /> {customImage ? 'Substituir capa' : 'Enviar capa'}
                   <input type="file" accept="image/png,image/jpeg,image/webp" className="sr-only" onChange={(event) => { void uploadCover(record, event.target.files?.[0]); event.currentTarget.value = ''; }} />
                 </label>
+                <button type="button" onClick={(event) => { event.preventDefault(); event.stopPropagation(); useCatalogThumbnail(record); }} className="inline-flex items-center justify-center gap-2 rounded-lg border border-cyan-400/30 px-3 py-2 text-[11px] font-extrabold text-cyan-300 transition hover:bg-cyan-400/10" title="Usar a miniatura original cadastrada no Acervo digital"><ImagePlus className="h-3.5 w-3.5" /> Buscar miniatura</button>
                 {customImage && <button type="button" onClick={() => removeCover(record)} className="rounded-lg border border-rose-400/30 p-2 text-rose-300 transition hover:bg-rose-400/10" title="Remover capa personalizada" aria-label="Remover capa personalizada"><Trash2 className="h-4 w-4" /></button>}
                 {record.isCustomPublicBook && <button type="button" onClick={() => removeCustomBook(record)} className="rounded-lg border border-rose-400/30 p-2 text-rose-300 transition hover:bg-rose-400/10" title="Remover livro manual" aria-label="Remover livro manual"><Trash2 className="h-4 w-4" /></button>}
               </div>

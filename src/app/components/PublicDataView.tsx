@@ -1,6 +1,6 @@
 // @ts-nocheck
 import React, { useEffect, useMemo, useState } from 'react';
-import { Download, FileJson, Search, ExternalLink, Database, RefreshCw, BarChart3, ListFilter, X, FileText, Headphones, ShieldCheck, BookOpen } from 'lucide-react';
+import { Search, ExternalLink, RefreshCw, X, FileText, Headphones, ShieldCheck, BookOpen, Link2, Check, Users, SlidersHorizontal, Plus, Grid2X2, Heart, Sparkles, Mountain, Feather, Smile, UserRound, Atom, GraduationCap, Landmark, ChevronDown } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { BookCover } from './BookCover';
 import { getPublicCatalogRecordKey, readPublicCatalogCustomBooks, readPublicCatalogImageOverrides, readPublicCatalogPdfOverrides } from '../utils/publicCatalogImages';
@@ -24,6 +24,7 @@ export function PublicDataView() {
   const [selected] = useState(DATASETS[0]);
   const [selectedRecord, setSelectedRecord] = useState<any>(null);
   const [showPdfReader, setShowPdfReader] = useState(false);
+  const [copiedBookLink, setCopiedBookLink] = useState(false);
   const [preview, setPreview] = useState<any>(null);
   const [coverOverrides, setCoverOverrides] = useState<Record<string, string>>(() => readPublicCatalogImageOverrides());
   const [pdfOverrides, setPdfOverrides] = useState<Record<string, string>>(() => readPublicCatalogPdfOverrides());
@@ -107,6 +108,76 @@ export function PublicDataView() {
     audioUrl: record?.audioUrl || record?.audio_url || record?.links?.audio || '',
   });
 
+  const getBookLinkKey = (record: any) => String(record?.slug || record?.id || record?.url || record?.titulo_inferido_do_slug || '');
+
+  const getBookInternalUrl = (record: any) => {
+    if (typeof window === 'undefined') return '';
+    const url = new URL(window.location.href);
+    url.searchParams.set('livro', getBookLinkKey(record));
+    return url.toString();
+  };
+
+  const updateBookQuery = (record: any) => {
+    if (typeof window === 'undefined') return;
+    const url = new URL(window.location.href);
+    url.searchParams.set('livro', getBookLinkKey(record));
+    window.history.pushState({ livro: getBookLinkKey(record) }, '', url);
+  };
+
+  const clearBookQuery = () => {
+    if (typeof window === 'undefined') return;
+    const url = new URL(window.location.href);
+    url.searchParams.delete('livro');
+    window.history.pushState({}, '', url);
+  };
+
+  const openBook = (record: any) => {
+    updateBookQuery(record);
+    setSelectedRecord(record);
+    setShowPdfReader(false);
+    setCopiedBookLink(false);
+  };
+
+  const closeBook = () => {
+    clearBookQuery();
+    setSelectedRecord(null);
+    setShowPdfReader(false);
+    setCopiedBookLink(false);
+  };
+
+  const copyBookLink = async (record: any) => {
+    try {
+      await navigator.clipboard.writeText(getBookInternalUrl(record));
+      setCopiedBookLink(true);
+      window.setTimeout(() => setCopiedBookLink(false), 1800);
+    } catch {
+      setError('Não foi possível copiar o link automaticamente.');
+    }
+  };
+
+  useEffect(() => {
+    if (!records.length || typeof window === 'undefined') return;
+    const requestedKey = new URLSearchParams(window.location.search).get('livro');
+    if (!requestedKey) return;
+    const requestedRecord = records.find((record) => getBookLinkKey(record) === requestedKey);
+    if (requestedRecord) setSelectedRecord(requestedRecord);
+  }, [records]);
+
+  useEffect(() => {
+    const handleHistoryChange = () => {
+      const requestedKey = new URLSearchParams(window.location.search).get('livro');
+      if (!requestedKey) {
+        setSelectedRecord(null);
+        setShowPdfReader(false);
+        return;
+      }
+      const requestedRecord = records.find((record) => getBookLinkKey(record) === requestedKey);
+      if (requestedRecord) setSelectedRecord(requestedRecord);
+    };
+    window.addEventListener('popstate', handleHistoryChange);
+    return () => window.removeEventListener('popstate', handleHistoryChange);
+  }, [records]);
+
   const withCustomCover = (record: any) => ({
     ...record,
     imagem_capa_publica: coverOverrides[getPublicCatalogRecordKey(record)] || record?.imagem_capa_publica,
@@ -117,112 +188,55 @@ export function PublicDataView() {
   const heading = isDark || isPurple || isKinetic || isOcean || isEmerald ? 'text-white' : 'text-slate-900';
 
   return (
-    <section className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-      <div className={`relative overflow-hidden rounded-[2rem] border p-6 shadow-2xl sm:p-9 ${surface}`}>
-        <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full bg-cyan-400/10 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 left-10 h-64 w-64 rounded-full bg-emerald-400/10 blur-3xl" />
-        <div className="relative">
-          <div className="mb-8 flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
-            <div>
-              <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">
-                <Database className="h-3.5 w-3.5" /> Dados públicos
-              </div>
-              <h1 className={`font-display text-3xl font-black tracking-tight sm:text-4xl ${heading}`}>Biblioteca de arquivos</h1>
-              <p className={`mt-3 max-w-2xl text-sm leading-6 sm:text-base ${muted}`}>
-                Consulte e baixe os JSONs gerados a partir do conteúdo público do Baixe Livros. A página exibe metadados e índices, sem copiar o conteúdo integral das obras.
-              </p>
-            </div>
+    <section className="relative mx-auto w-full max-w-[1600px] overflow-hidden rounded-[2rem] bg-[#075b60] px-4 py-5 shadow-2xl sm:px-8 sm:py-7">
+      <div className="pointer-events-none absolute -left-16 -top-16 h-48 w-48 rounded-full bg-[#ffd14a] opacity-90 blur-[1px]" />
+      <div className="pointer-events-none absolute -bottom-20 -right-16 h-64 w-64 rounded-full bg-[#ffd14a] opacity-90" />
+      <div className="pointer-events-none absolute right-20 top-0 h-16 w-72 rotate-6 rounded-full bg-[#1d7a75]/80 blur-sm" />
+      <div className="relative z-10">
+        <div className="flex flex-col gap-3 xl:flex-row xl:items-center">
+          <div className="flex min-h-12 flex-1 items-center gap-3 rounded-full border-4 border-[#f7f0df] bg-[#fffaf0] px-5 text-[#345657] shadow-lg">
+            <Search className="h-5 w-5 shrink-0" />
+            <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Buscar por título, autor ou palavra-chave..." className="w-full bg-transparent text-sm font-medium outline-none placeholder:text-[#718383]" aria-label="Buscar no Acervo digital" />
           </div>
-
-          <div className={`mt-6 rounded-2xl border p-4 sm:p-5 ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#041522]/70' : 'border-slate-200 bg-slate-50/80'}`}>
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-              <div>
-                <h2 className={`text-lg font-extrabold ${heading}`}>{selected.title}</h2>
-                <p className={`mt-1 text-xs ${muted}`}>Prévia dos primeiros registros. O arquivo inteiro está disponível no botão de download.</p>
-              </div>
-              <a download href={selected.file} className="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-4 py-2.5 text-sm font-extrabold text-slate-950 shadow-lg shadow-emerald-950/20 transition hover:-translate-y-0.5 hover:bg-emerald-400">
-                <Download className="h-4 w-4" /> Baixar JSON
-              </a>
-            </div>
-            <div className="relative mt-5">
-              <div className={`mb-3 flex items-center gap-3 rounded-xl border px-3 py-2 ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#092032]' : 'border-slate-200 bg-white'}`}>
-                <Search className="h-4 w-4 text-cyan-400" />
-                <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Buscar por título, autor, URL ou palavra-chave..." className={`w-full bg-transparent text-sm outline-none ${heading} placeholder:text-slate-500`} />
-              </div>
-              <div className="mb-4 grid gap-3 sm:grid-cols-2">
-                <select value={selectedCategory} onChange={(event) => setSelectedCategory(event.target.value)} className={`rounded-xl border px-3 py-2.5 text-sm outline-none ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#092032] text-slate-200' : 'border-slate-200 bg-white text-slate-700'}`}>
-                  <option value="">Todas as categorias</option>
-                  {categoryOptions.map((category: string) => <option key={category} value={category}>{category}</option>)}
-                </select>
-                <select value={selectedTag} onChange={(event) => setSelectedTag(event.target.value)} className={`rounded-xl border px-3 py-2.5 text-sm outline-none ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#092032] text-slate-200' : 'border-slate-200 bg-white text-slate-700'}`}>
-                  <option value="">Todas as tags</option>
-                  {tagOptions.map(([tag, count]: any) => <option key={tag} value={tag}>{tag.replaceAll('-', ' ')} ({count})</option>)}
-                </select>
-              </div>
-              {isCatalog && !loading && !error && (
-                <div className="mb-4 grid gap-3 sm:grid-cols-3">
-                  <div className={`rounded-xl border p-4 ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#092032]/70' : 'border-slate-200 bg-white'}`}>
-                    <div className="flex items-center gap-2 text-cyan-300"><BarChart3 className="h-4 w-4" /><span className="text-xs font-bold uppercase tracking-wider">Publicações</span></div>
-                    <p className={`mt-2 text-2xl font-black ${heading}`}>{preview?.catalogo?.quantidade_registros?.toLocaleString('pt-BR') || records.length}</p>
-                  </div>
-                  <div className={`rounded-xl border p-4 ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#092032]/70' : 'border-slate-200 bg-white'}`}>
-                    <div className="flex items-center gap-2 text-emerald-300"><ListFilter className="h-4 w-4" /><span className="text-xs font-bold uppercase tracking-wider">Categorias</span></div>
-                    <p className={`mt-2 text-2xl font-black ${heading}`}>{Object.keys(categoryStats).length}</p>
-                  </div>
-                  <div className={`rounded-xl border p-4 ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#092032]/70' : 'border-slate-200 bg-white'}`}>
-                    <div className="flex items-center gap-2 text-amber-300"><FileJson className="h-4 w-4" /><span className="text-xs font-bold uppercase tracking-wider">Exibindo</span></div>
-                    <p className={`mt-2 text-2xl font-black ${heading}`}>{filteredRecords.length}</p>
-                  </div>
-                </div>
-              )}
-              {isCatalog && !loading && !error && categoryEntries.length > 0 && (
-                <div className="mb-4 flex gap-2 overflow-x-auto pb-1">
-                  {categoryEntries.slice(0, 10).map(([category, count]: any) => (
-                    <button key={category} onClick={() => { setSelectedCategory(selectedCategory === category ? '' : category); setQuery(''); }} className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-bold transition hover:bg-cyan-400/20 ${selectedCategory === category ? 'border-cyan-300 bg-cyan-400/25 text-cyan-100' : 'border-cyan-400/25 bg-cyan-400/10 text-cyan-200'}`}>
-                      {category} <span className="text-cyan-400/70">{count}</span>
-                    </button>
-                  ))}
-                </div>
-              )}
-              {isCatalog && !loading && !error && tagOptions.length > 0 && (
-                <div className="mb-4 flex gap-2 overflow-x-auto pb-1">
-                  {tagOptions.slice(0, 12).map(([tag, count]: any) => (
-                    <button key={tag} onClick={() => { setSelectedTag(selectedTag === tag ? '' : tag); setQuery(''); }} className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition hover:bg-emerald-400/20 ${selectedTag === tag ? 'border-emerald-300 bg-emerald-400/25 text-emerald-100' : 'border-emerald-400/25 bg-emerald-400/10 text-emerald-200'}`}>
-                      #{tag.replaceAll('-', ' ')} <span className="text-emerald-400/70">{count}</span>
-                    </button>
-                  ))}
-                </div>
-              )}
-              {!loading && !error && isCatalog && (
-                <div className={`mb-4 overflow-hidden rounded-xl border ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#061622]' : 'border-slate-200 bg-white'}`}>
-                  <div className={`grid grid-cols-[1.7fr_1fr_1.4fr] gap-3 border-b px-4 py-3 text-[10px] font-black uppercase tracking-wider ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] text-slate-400' : 'border-slate-200 text-slate-500'}`}>
-                    <span>Título</span><span>Categoria</span><span>Atualização</span>
-                  </div>
-                  <div className="max-h-[430px] overflow-auto">
-                    {filteredRecords.map((item: any, index: number) => {
-                      const rowPalette = index % 2 === 0
-                        ? 'bg-purple-700 text-blue-100 hover:bg-purple-600'
-                        : 'bg-orange-300 text-blue-950 hover:bg-orange-200';
-                      const secondaryText = index % 2 === 0 ? 'text-blue-100/85' : 'text-blue-800';
-                      return (
-                        <button type="button" key={item.url || item.id || item.titulo_inferido_do_slug} onClick={() => { setSelectedRecord(item); setShowPdfReader(false); }} className={`grid w-full grid-cols-[1.7fr_1fr_1.4fr] gap-3 border-b border-white/25 px-4 py-3 text-left text-xs transition last:border-b-0 ${rowPalette}`}>
-                          <span className="group relative flex min-w-0 items-center gap-3" title={item.titulo_inferido_do_slug}>
-                            <BookCover book={withCustomCover(item)} className="relative z-0 h-12 w-9 shrink-0 rounded object-cover shadow-sm ring-1 ring-black/10" fallbackClassName="relative z-0 h-12 w-9 shrink-0 rounded shadow-sm ring-1 ring-black/10" iconClassName="h-4 w-4" />
-                            <span className="truncate font-semibold">{item.titulo_inferido_do_slug}</span>
-                          </span>
-                          <span className={`truncate font-medium ${secondaryText}`} title={item.categoria_caminho}>{item.categoria_principal || 'Sem categoria'}</span>
-                          <span className={`truncate ${secondaryText}`}>{item.ultima_atualizacao_no_sitemap?.slice(0, 10) || '—'}</span>
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
-              {loading && <div className={`flex items-center gap-2 rounded-xl border p-4 text-sm text-slate-400 ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#020b12]' : 'border-slate-200 bg-slate-950'}`}><RefreshCw className="h-3.5 w-3.5 animate-spin" /> Carregando catálogo...</div>}
-              {error && <p className="rounded-xl border border-rose-400/30 bg-rose-950/30 p-4 text-sm text-rose-300">{error}</p>}
-            </div>
+          <div className="flex flex-wrap gap-2">
+            <button type="button" className="inline-flex items-center gap-2 rounded-full bg-[#087f86] px-5 py-3 text-sm font-extrabold text-white shadow-md transition hover:bg-[#09969d]"><Users className="h-4 w-4" /> Autores</button>
+            <button type="button" onClick={() => document.getElementById('acervo-filtros')?.scrollIntoView({ behavior: 'smooth', block: 'center' })} className="inline-flex items-center gap-2 rounded-full bg-[#087f86] px-5 py-3 text-sm font-extrabold text-white shadow-md transition hover:bg-[#09969d]"><SlidersHorizontal className="h-4 w-4" /> Filtros <ChevronDown className="h-4 w-4" /></button>
+            <button type="button" className="inline-flex items-center gap-2 rounded-full bg-[#ffd23f] px-5 py-3 text-sm font-extrabold text-[#173c3d] shadow-md transition hover:bg-[#ffe27c]"><Plus className="h-4 w-4" /> Cadastrar livro</button>
           </div>
         </div>
+
+        <div id="acervo-filtros" className="mt-5 flex gap-2 overflow-x-auto pb-2">
+          <button type="button" onClick={() => { setSelectedCategory(''); setSelectedTag(''); }} className={`inline-flex shrink-0 items-center gap-2 rounded-full border-4 px-5 py-2.5 text-sm font-extrabold transition ${!selectedCategory && !selectedTag ? 'border-[#fffaf0] bg-[#fffaf0] text-[#087f86]' : 'border-transparent bg-[#e9d3ff] text-[#553a70]'}`}><Grid2X2 className="h-4 w-4" /> Todos</button>
+          {categoryOptions.slice(0, 11).map((category: string, index: number) => {
+            const palette = ['bg-[#9f5de4]', 'bg-[#f05b64]', 'bg-[#f6aa34]', 'bg-[#2dbb7c]', 'bg-[#8f62d9]', 'bg-[#3e8be5]', 'bg-[#ed72a9]', 'bg-[#18a6aa]', 'bg-[#f28e45]', 'bg-[#30b981]', 'bg-[#8a6ad7]'];
+            const icons = [BookOpen, Heart, Sparkles, Mountain, Feather, Smile, UserRound, Atom, GraduationCap, Landmark, BookOpen];
+            const Icon = icons[index % icons.length];
+            const active = selectedCategory === category;
+            return <button type="button" key={category} onClick={() => { setSelectedCategory(active ? '' : category); setSelectedTag(''); }} className={`inline-flex shrink-0 items-center gap-2 rounded-full px-5 py-2.5 text-sm font-extrabold text-white shadow-sm transition hover:brightness-110 ${palette[index]} ${active ? 'ring-4 ring-[#fff4c9]' : ''}`}><Icon className="h-4 w-4" /> {category.replaceAll('-', ' ')}</button>;
+          })}
+        </div>
+
+        <div className="mt-2 flex items-end justify-between gap-3 text-white">
+          <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b8f2df]">Acervo digital</p><h1 className="mt-1 text-2xl font-black sm:text-3xl">Catálogo completo</h1></div>
+          <span className="rounded-full bg-[#064c51]/70 px-4 py-2 text-xs font-bold">{preview?.catalogo?.quantidade_registros?.toLocaleString('pt-BR') || records.length} livros</span>
+        </div>
+
+        {selectedTag && <button type="button" onClick={() => setSelectedTag('')} className="mt-3 rounded-full bg-[#fffaf0] px-4 py-2 text-xs font-bold text-[#087f86]">Tag: {selectedTag} ×</button>}
+        {loading && <div className="mt-5 flex items-center gap-2 rounded-2xl bg-[#fffaf0] p-6 text-sm text-[#31585a]"><RefreshCw className="h-4 w-4 animate-spin" /> Carregando catálogo...</div>}
+        {error && <p className="mt-5 rounded-2xl bg-rose-950/70 p-4 text-sm text-rose-100">{error}</p>}
+        {!loading && !error && <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-6">
+          {filteredRecords.map((item: any) => (
+            <article key={item.url || item.id || item.titulo_inferido_do_slug} role="button" tabIndex={0} onClick={() => openBook(item)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openBook(item); } }} aria-label={`Abrir detalhes de ${item.titulo_inferido_do_slug || 'livro'}`} className="group flex min-h-[355px] cursor-pointer flex-col rounded-[1.25rem] bg-[#fff8e9] p-3 text-[#254b4d] shadow-xl transition duration-200 hover:-translate-y-1 hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-[#ffd23f]/80">
+              <div className="relative overflow-hidden rounded-xl bg-[#e8dfcf]">
+                <BookCover book={withCustomCover(item)} className="h-48 w-full object-cover transition duration-300 group-hover:scale-[1.03]" fallbackClassName="h-48 w-full rounded-xl shadow-inner" iconClassName="h-10 w-10" />
+                <span className="absolute left-2 top-2 inline-flex items-center gap-1 rounded-full bg-[#16b978] px-2.5 py-1 text-[10px] font-black text-white shadow"><Check className="h-3 w-3" /> Disponível</span>
+              </div>
+              <div className="flex flex-1 flex-col px-1 pt-3"><h2 className="line-clamp-2 text-sm font-black leading-tight">{item.titulo_inferido_do_slug || 'Título sem identificação'}</h2><p className="mt-1 line-clamp-1 text-xs text-[#6d7771]">{item.autor || 'Autor não informado'}</p><p className="mt-2 flex items-center gap-1 text-xs font-bold text-[#9b61c9]"><BookOpen className="h-3.5 w-3.5" /> {(item.categoria_principal || item.categoria || 'Catálogo').replaceAll('-', ' ')}</p><span className="mt-auto pt-4 text-xs font-bold text-[#168b91]">Clique para abrir a ficha</span></div>
+            </article>
+          ))}
+        </div>}
+        {!loading && !error && filteredRecords.length === 0 && <div className="mt-5 rounded-2xl bg-[#fff8e9] p-10 text-center text-sm font-bold text-[#31585a]">Nenhum livro encontrado. Tente outro título ou categoria.</div>}
+        {!loading && !error && filteredRecords.length > 0 && <p className="mt-4 text-xs font-semibold text-[#b8f2df]">Exibindo até 60 resultados. Use a busca para localizar outros livros do catálogo.</p>}
       </div>
 
       {selectedRecord && (
@@ -235,7 +249,8 @@ export function PublicDataView() {
               </div>
               <div className="flex shrink-0 items-center gap-2">
                 <span className="hidden rounded-lg border border-cyan-400/20 px-3 py-2 text-xs font-semibold text-cyan-300 sm:inline-flex">Fonte: {selectedRecord.sourceName || 'Baixe Livros'}</span>
-              <button onClick={() => { setSelectedRecord(null); setShowPdfReader(false); }} className="rounded-lg border border-rose-400/30 p-2 text-rose-300 transition hover:bg-rose-400/10" aria-label="Fechar visualização"><X className="h-5 w-5" /></button>
+              <button type="button" onClick={() => copyBookLink(selectedRecord)} className="inline-flex items-center gap-2 rounded-lg border border-cyan-400/30 px-3 py-2 text-xs font-bold text-cyan-200 transition hover:bg-cyan-400/10" title="Copiar link desta ficha">{copiedBookLink ? <Check className="h-4 w-4 text-emerald-300" /> : <Link2 className="h-4 w-4" />}<span className="hidden sm:inline">{copiedBookLink ? 'Link copiado' : 'Copiar link'}</span></button>
+              <button onClick={closeBook} className="rounded-lg border border-rose-400/30 p-2 text-rose-300 transition hover:bg-rose-400/10" aria-label="Fechar visualização"><X className="h-5 w-5" /></button>
               </div>
             </div>
             {(() => {
@@ -258,7 +273,7 @@ export function PublicDataView() {
                         {audioUrl ? <div className="rounded-xl border border-cyan-400/30 bg-cyan-400/5 p-4 sm:col-span-2"><div className="mb-3 flex items-center gap-2 text-sm font-bold text-cyan-200"><Headphones className="h-4 w-4" /> Ouvir no aplicativo</div><audio controls preload="none" className="h-11 w-full" src={audioUrl}>Seu navegador não suporta a reprodução de áudio.</audio><p className="mt-2 text-[11px] text-slate-400">A reprodução é feita diretamente pelo player, sem baixar o audiolivro para o aplicativo.</p></div> : <div className="rounded-xl border border-slate-500/25 bg-slate-500/10 p-3 text-xs text-slate-400"><Headphones className="mb-1 h-4 w-4" /> Áudio não disponível</div>}
                       </div>
                       {pdfUrl && showPdfReader && <div className="mt-5 overflow-hidden rounded-2xl border border-emerald-400/25 bg-slate-950"><div className="flex items-center justify-between gap-3 border-b border-emerald-400/20 px-4 py-3"><div className="flex items-center gap-2 text-sm font-bold text-emerald-200"><BookOpen className="h-4 w-4" /> Leitor PDF</div><a href={pdfUrl} download target="_blank" rel="noreferrer" className="text-xs font-bold text-emerald-300 underline">Baixar este PDF</a></div><iframe title={`Leitor PDF de ${selectedRecord.titulo_inferido_do_slug}`} src={`${pdfUrl}#toolbar=1&navpanes=0`} className="h-[70vh] w-full bg-white" /></div>}
-                      <div className={`mt-6 rounded-xl border p-4 text-xs leading-5 ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#092032]/70 text-slate-400' : 'border-slate-200 bg-white text-slate-500'}`}><strong className={heading}>Fonte e direitos</strong><br />{selectedRecord.rightsNote || 'Metadados públicos catalogados a partir do Baixe Livros. O download só deve ser habilitado quando existir um arquivo direto com uso autorizado ou em domínio público.'}{selectedRecord.sourceUrl && <><br /><a href={selectedRecord.sourceUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block text-cyan-300 underline">Consultar fonte</a></>}</div>
+                      <div className={`mt-6 rounded-xl border p-4 text-xs leading-5 ${isDark || isPurple || isKinetic || isOcean || isEmerald ? 'border-[#163650] bg-[#092032]/70 text-slate-400' : 'border-slate-200 bg-white text-slate-500'}`}><strong className={heading}>Fonte e direitos</strong><br />{selectedRecord.rightsNote || 'Metadados públicos catalogados a partir do Baixe Livros. O download só deve ser habilitado quando existir um arquivo direto com uso autorizado ou em domínio público.'}{(selectedRecord.sourceUrl || selectedRecord.url) && <><br /><a href={selectedRecord.sourceUrl || selectedRecord.url} target="_blank" rel="noreferrer" className="mt-2 inline-flex items-center gap-1 text-cyan-300 underline"><ExternalLink className="h-3 w-3" /> Consultar ficha original</a></>}</div>
                     </div>
                   </div>
                 </div>

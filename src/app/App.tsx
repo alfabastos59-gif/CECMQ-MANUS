@@ -186,7 +186,13 @@ export default function App() {
 
   // UI state
   const [activeTab, setActiveTab] = useState<ActiveTab>(() => {
-    if (typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('livro')) return 'dados_publicos';
+    if (typeof window !== 'undefined') {
+      const params = new URLSearchParams(window.location.search);
+      const requestedTab = params.get('tab') as ActiveTab | null;
+      const validTabs: ActiveTab[] = ['inicio', 'catalogo', 'ranking', 'missao_quiterio', 'meu_historico', 'emprestimos', 'sugestoes', 'dados_publicos', 'sobre', 'admin', 'relatorios', 'mobile_view'];
+      if (requestedTab && validTabs.includes(requestedTab)) return requestedTab;
+      if (params.has('livro')) return 'dados_publicos';
+    }
     return 'inicio';
   });
   const [selectedBook, setSelectedBook] = useState<Book | null>(null);
@@ -1079,7 +1085,7 @@ export default function App() {
 
         {/* TAB: MISSÃO QUITÉRIO (Jogo de Perguntas Literárias) */}
         {activeTab === 'missao_quiterio' && (
-          <MissaoJogo students={students} books={books} loans={loans} onVoltarInicio={() => setActiveTab('inicio')} />
+          <MissaoJogo students={students} books={books} loans={loans} onVoltarInicio={() => setActiveTab('inicio')} onAbrirRanking={() => setActiveTab('ranking')} />
         )}
 
         {/* TAB: MEU HISTÓRICO (Área Exclusiva do Aluno) */}

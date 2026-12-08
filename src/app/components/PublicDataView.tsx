@@ -1,6 +1,6 @@
 // @ts-nocheck
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, ExternalLink, RefreshCw, X, FileText, Headphones, ShieldCheck, BookOpen, Link2, Check, Users, SlidersHorizontal, Plus, Grid2X2, Heart, Sparkles, Mountain, Feather, Smile, UserRound, Atom, GraduationCap, Landmark, ChevronDown } from 'lucide-react';
+import { Search, ExternalLink, RefreshCw, X, FileText, Headphones, ShieldCheck, BookOpen, Download, Link2, Check, Users, SlidersHorizontal, Plus, Grid2X2, Heart, Sparkles, Mountain, Feather, Smile, UserRound, Atom, GraduationCap, Landmark, ChevronDown } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { BookCover } from './BookCover';
 import { getPublicCatalogRecordKey, readPublicCatalogCustomBooks, readPublicCatalogImageOverrides, readPublicCatalogPdfOverrides } from '../utils/publicCatalogImages';

@@ -13,7 +13,10 @@ canvas{display:block;width:100%;height:100%;touch-action:none}
 #done button{margin-top:6px;border:0;border-radius:99px;padding:9px 18px;background:#f08a24;color:#fff;font-size:15px;font-weight:600;cursor:pointer}
 #nav{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));border:0;border-radius:99px;padding:9px 16px;background:var(--hud);color:var(--hudt);font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.25)}
 #home{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));border:0;border-radius:99px;padding:9px 16px;background:var(--hud);color:var(--hudt);font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.25);z-index:30}
+#ranking{position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top,0px));border:2px solid #ffd166;border-radius:12px;padding:10px 16px;background:linear-gradient(#ffa526,#ff7a00);color:#1a1200;font-size:16px;font-weight:900;letter-spacing:.02em;cursor:pointer;box-shadow:0 4px 0 #b9560a,0 6px 16px rgba(0,0,0,.25);transition:.15s;z-index:30}
+#ranking:hover{transform:translateY(-2px)}#ranking:active{transform:translateY(2px);box-shadow:0 2px 0 #b9560a}
 body.touch #home{bottom:auto;top:calc(10px + env(safe-area-inset-top,0px));font-size:12px;padding:7px 12px}
+body.touch #ranking{font-size:14px;padding:8px 12px}
 #done button#b2{background:rgba(0,0,0,.14);color:var(--hudt)}
 @keyframes pop{0%{transform:translateX(-50%) scale(.3);opacity:0}70%{transform:translateX(-50%) scale(1.08);opacity:1}100%{transform:translateX(-50%) scale(1)}}
 #done:not([hidden]){animation:pop .5s}
@@ -118,8 +121,9 @@ body.touch #tst{bottom:auto;top:calc(52px + env(safe-area-inset-top,0px))}
  <div id="prog"><span class="pi" id="pi1">🌾</span><div class="tr"><i id="pf"></i></div><span class="pi" id="pi2">🏫</span></div>
 </div>
 <div id="done" hidden><b id="dt">🎒 Chegamos na escola!</b><span id="dd">Boa aula, gatinho! 📚</span><button id="again">Voltar para a fazenda</button><button id="b2" hidden></button></div>
-<button id="nav" hidden></button>
-<button id="home" hidden>🏠 Início</button>
+ <button id="nav" hidden></button>
+ <button id="home" hidden>🏠 Início</button>
+ <button id="ranking" hidden aria-label="Abrir Ranking da Missão Quitério">🏆 Ranking</button>
 <button id="tst" hidden>🧪 Testar fases</button>
 <div id="tp" hidden><div><b>🧪 Testar fases</b><button class="x" id="tpx">Fechar</button></div></div>
 <div id="pad" hidden>
@@ -424,8 +428,9 @@ function say(s,d=6){lib.bubble={s,t0:performance.now()/1000,dur:d}}
 function go(cb){tr={p:0,dir:1,cb,x:phase=='run'?W/2:hc.x,y:phase=='run'?H*.7:hc.y}}
 function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function setNav(t,f){const n=document.getElementById('nav');n.textContent=t;n.hidden=!t;navFn=f}
-function setHome(on){document.getElementById('home').hidden=!on}
+function setHome(on){document.getElementById('home').hidden=!on;document.getElementById('ranking').hidden=!on}
 document.getElementById('home').onclick=()=>{ac();try{window.parent&&window.parent.postMessage({type:'mq-voltar-inicio'},'*')}catch(e){}}
+document.getElementById('ranking').onclick=()=>{ac();try{window.parent&&window.parent.postMessage({type:'mq-abrir-ranking'},'*')}catch(e){}}
 document.getElementById('nav').onclick=()=>{ac();navFn&&navFn()};
 function burst(x,y,cols){for(let i=0;i<30;i++)conf.push({x,y,vx:(Math.random()-.5)*420,vy:-Math.random()*430,a:Math.random()*6,va:(Math.random()-.5)*12,c:cols[i%cols.length]})}
 function cheerS(){ac();[523,659,784,1047].forEach((f,i)=>setTimeout(()=>blip(f,f*1.02,.18,'triangle',.22),i*110))}

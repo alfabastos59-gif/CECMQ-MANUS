@@ -15,7 +15,6 @@ import {
   Users,
   Calendar,
   Share2,
-  Printer,
   ChevronRight,
   Star,
   Cat,
@@ -231,11 +230,6 @@ export const RankingView: React.FC<RankingViewProps> = ({
   // Top 1 Book
   const top1Book = fullBookRanking[0];
 
-  // Print Ranking Handler
-  const handlePrint = () => {
-    window.print();
-  };
-
   return (
     <div
       className={`min-h-screen py-8 sm:py-12 transition-colors duration-200 ${
@@ -275,21 +269,6 @@ export const RankingView: React.FC<RankingViewProps> = ({
             </div>
           </div>
 
-          {/* Action Buttons */}
-          <div className="flex items-center gap-2.5">
-            <button
-              onClick={handlePrint}
-              title="Imprimir Ranking para Mural"
-              className={`px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center gap-2 border shadow-sm transition cursor-pointer ${
-                isDark
-                  ? 'bg-[#092032] border-[#163650] text-slate-300 hover:text-white hover:border-slate-500'
-                  : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-100'
-              }`}
-            >
-              <Printer className="w-4 h-4 text-emerald-500" />
-              <span className="hidden sm:inline">Imprimir Mural</span>
-            </button>
-          </div>
         </div>
 
         {/* ===================================================================== */}

@@ -10,17 +10,18 @@ async function sha(s: string) {
 const curto = (t: string, n = 220) => (t && t.length > n ? t.slice(0, n).trimEnd() + "…" : t || "");
 
 /** Jogo "Missão Quitério" (HTML independente) alimentado pelos dados da biblioteca. */
-export default function MissaoJogo({ students, books, loans, onVoltarInicio }: { students: Student[]; books: Book[]; loans: Loan[]; onVoltarInicio?: () => void }) {
+export default function MissaoJogo({ students, books, loans, onVoltarInicio, onAbrirRanking }: { students: Student[]; books: Book[]; loans: Loan[]; onVoltarInicio?: () => void; onAbrirRanking?: () => void }) {
   const [pronto, setPronto] = useState(false);
 
   useEffect(() => {
-    if (!onVoltarInicio) return;
     const ouvir = (e: MessageEvent) => {
-      if (e.origin === window.location.origin && (e.data as any)?.type === "mq-voltar-inicio") onVoltarInicio();
+      if (e.origin !== window.location.origin) return;
+      if ((e.data as any)?.type === "mq-voltar-inicio") onVoltarInicio?.();
+      if ((e.data as any)?.type === "mq-abrir-ranking") onAbrirRanking?.();
     };
     window.addEventListener("message", ouvir);
     return () => window.removeEventListener("message", ouvir);
-  }, [onVoltarInicio]);
+  }, [onVoltarInicio, onAbrirRanking]);
 
   useEffect(() => {
     let vivo = true;

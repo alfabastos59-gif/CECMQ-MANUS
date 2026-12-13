@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ArrowUpRight, CalendarDays, ChevronLeft, ChevronRight, Clock3, Newspaper, RefreshCw, Radio } from "lucide-react";
 import type { NewsItem, NewsResponse } from "../types/news";
+import { DEFAULT_NEWS_BANNER_IMAGES, getNewsBannerImages, NEWS_BANNER_IMAGES_EVENT } from "../utils/newsBannerImages";
 
 const FALLBACK_ITEM: NewsItem = {
   id: "mec-livros-fallback",
@@ -10,12 +11,6 @@ const FALLBACK_ITEM: NewsItem = {
   source: "MEC · Educação e Pesquisa",
   publishedAt: "2026-11-30T00:00:00-03:00",
 };
-
-const LOCAL_BANNER_IMAGES = [
-  "/assets/news/imagem1.webp",
-  "/assets/news/imagem2.jpg",
-  "/assets/news/imagem3.jpg",
-];
 
 function formatDate(value: string) {
   const date = new Date(value);
@@ -57,6 +52,7 @@ export default function NewsBanner() {
   const [items, setItems] = useState<NewsItem[]>([]);
   const [activeIndex, setActiveIndex] = useState(0);
   const [imageRotation, setImageRotation] = useState(0);
+  const [bannerImages, setBannerImages] = useState<string[]>(() => getNewsBannerImages());
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -84,11 +80,21 @@ export default function NewsBanner() {
   useEffect(() => { void loadNews(); }, [loadNews]);
 
   useEffect(() => {
-    const timer = window.setInterval(() => {
-      setImageRotation((current) => (current + 1) % LOCAL_BANNER_IMAGES.length);
-    }, 2_000);
-    return () => window.clearInterval(timer);
+    const refreshImages = () => setBannerImages(getNewsBannerImages());
+    window.addEventListener(NEWS_BANNER_IMAGES_EVENT, refreshImages);
+    window.addEventListener('storage', refreshImages);
+    return () => {
+      window.removeEventListener(NEWS_BANNER_IMAGES_EVENT, refreshImages);
+      window.removeEventListener('storage', refreshImages);
+    };
   }, []);
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setImageRotation((current) => (current + 1) % bannerImages.length);
+    }, 5_000);
+    return () => window.clearInterval(timer);
+  }, [bannerImages.length]);
 
   useEffect(() => {
     if (paused || items.length < 2) return;
@@ -127,7 +133,7 @@ export default function NewsBanner() {
         </div>
       ) : (
         <div className="relative z-10 grid gap-4 md:grid-cols-[1.35fr_0.8fr_0.8fr]" aria-live="polite">
-          {visibleItems.map((item, index) => <NewsCard key={`${item.id}-${index}`} item={item} localImage={LOCAL_BANNER_IMAGES[(index + imageRotation) % LOCAL_BANNER_IMAGES.length]} prominent={index === 0} />)}
+          {visibleItems.map((item, index) => <NewsCard key={`${item.id}-${index}`} item={item} localImage={bannerImages[(index + imageRotation) % bannerImages.length] || DEFAULT_NEWS_BANNER_IMAGES[index]} prominent={index === 0} />)}
         </div>
       )}
 

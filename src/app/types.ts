@@ -159,6 +159,7 @@ export type AdminSection =
   | 'carteirinhas'
   | 'autores'
   | 'acervo_digital'
+  | 'banner'
   | 'sugestoes'
   | 'usuarios_adm'
   | 'auditoria'

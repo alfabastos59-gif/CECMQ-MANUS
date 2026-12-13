@@ -49,6 +49,7 @@ import { StudentCardModal } from './StudentCardModal';
 import { AdminUsersView } from './AdminUsersView';
 import { AdminAuthorsView } from './AdminAuthorsView';
 import { AdminPublicCatalogView } from './AdminPublicCatalogView';
+import { AdminBannerView } from './AdminBannerView';
 import { AuditLogView } from './AuditLogView';
 import { AdminUserModal } from './AdminUserModal';
 import { ADMIN_AVATAR_OPTIONS } from '../data/adminAvatars';
@@ -304,6 +305,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               { id: 'carteirinhas', label: 'Carteira do Estudante', icon: CreditCard },
               { id: 'autores', label: 'Autores', icon: Feather },
               { id: 'acervo_digital', label: 'Acervo digital', icon: ImagePlus },
+              { id: 'banner', label: 'Banner', icon: ImagePlus },
               { id: 'sugestoes', label: 'Sugestões', icon: Lightbulb },
               { id: 'usuarios_adm', label: 'Usuários ADM', icon: ShieldCheck },
               { id: 'auditoria', label: 'Histórico & Auditoria', icon: History },
@@ -380,6 +382,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               {adminSection === 'carteirinhas' && 'Emissão de Carteirinhas'}
               {adminSection === 'autores' && 'Autores'}
               {adminSection === 'acervo_digital' && 'Acervo digital público'}
+              {adminSection === 'banner' && 'Banner de notícias'}
               {adminSection === 'sugestoes' && 'Sugestões de Leitores'}
               {adminSection === 'usuarios_adm' && 'Gestão de Usuários Administradores'}
               {adminSection === 'auditoria' && 'Histórico de Ações & Auditoria'}
@@ -393,6 +396,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
               {adminSection === 'emprestimos' && `Total de ${loans.length} registros no histórico`}
               {adminSection === 'autores' && 'Cadastre nome, foto e frases semanais que serão exibidas no HeroBanner da página inicial'}
               {adminSection === 'acervo_digital' && 'Gerencie as capas exibidas na página Baixe Livros'}
+              {adminSection === 'banner' && 'Gerencie as três imagens exibidas nas janelas de notícias da página inicial'}
               {adminSection === 'sugestoes' && `Total de ${suggestions.length} sugestões recebidas`}
               {adminSection === 'usuarios_adm' && `Total de ${adminUsers.length} administradores autorizados com avatares e controle de privilégios`}
               {adminSection === 'auditoria' && `Total de ${auditLogs.length} eventos registrados para rastreamento de acessos e modificações`}
@@ -1875,6 +1879,10 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
         {adminSection === 'acervo_digital' && (
           <AdminPublicCatalogView />
         )}
+
+        {adminSection === 'banner' && (
+          <AdminBannerView />
+        )}
       </main>
 
       {/* Modal de Gestão de Livros (Cadastro e Alteração) */}
@@ -2116,4 +2124,3 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
     </div>
   );
 };
-

@@ -13,7 +13,6 @@ import {
   BookMarked,
   Sparkles,
   Cat,
-  BookOpen,
   Info,
   Lightbulb,
   Film,
@@ -21,6 +20,7 @@ import {
   Home,
   Search,
   LibraryBig,
+  UserRound,
   PanelLeft,
 } from 'lucide-react';
 import { ActiveTab, UserSession, Book, Loan, Student, Suggestion, AdminUser, AuditLog } from '../types';
@@ -66,7 +66,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: 'nav-missao-quiterio', label: 'Missão Quitério', tab: 'missao_quiterio', icon: Cat, tone: 'from-amber-300 to-orange-500' },
   { id: 'nav-sugestoes', label: 'Sugestões', tab: 'sugestoes', icon: Lightbulb, tone: 'from-violet-400 to-fuchsia-500' },
   { id: 'nav-dados-publicos', label: 'Acervo digital', tab: 'dados_publicos', icon: FileText, tone: 'from-cyan-300 to-teal-500' },
-  { id: 'nav-autores', label: 'Autores', href: '/autores', icon: BookOpen, tone: 'from-emerald-300 to-green-500' },
+  { id: 'nav-autores', label: 'Autores', href: '/autores', icon: UserRound, tone: 'from-emerald-300 to-green-500' },
   { id: 'nav-sobre', label: 'Sobre', tab: 'sobre', icon: Info, tone: 'from-slate-300 to-slate-500' },
 ];
 

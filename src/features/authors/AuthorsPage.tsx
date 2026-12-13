@@ -125,7 +125,7 @@ export function AuthorsPage() {
   };
 
   return (
-    <div className="relative min-h-screen overflow-x-hidden bg-[#075b60] px-0 pb-10 text-[#254b4d] selection:bg-[#ffd23f] selection:text-[#173c3d]">
+    <div className="mq-shell-offset relative min-h-screen overflow-x-hidden bg-[#075b60] px-0 pb-10 pt-16 text-[#254b4d] selection:bg-[#ffd23f] selection:text-[#173c3d] md:ml-72 md:pt-0">
       <Header
         activeTab="inicio"
         setActiveTab={(tab) => {

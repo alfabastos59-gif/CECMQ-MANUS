@@ -984,7 +984,7 @@ export default function App() {
 
   return (
     <div
-      className={`min-h-screen flex flex-col font-sans transition-colors duration-200 ${
+      className={`mq-shell-offset min-h-screen flex flex-col font-sans transition-colors duration-200 pt-16 md:ml-72 md:pt-0 ${
         isEmerald
           ? 'bg-[#021726] text-slate-100 selection:bg-[#00e676] selection:text-slate-950'
           : isPurple

@@ -59,6 +59,20 @@
 .quiterio-window { box-shadow: var(--quiterio-shadow); }
 .quiterio-window [data-streamdown] { overflow-wrap: anywhere; }
 
+/* Sidebar interativa inspirada na referência visual enviada. */
+.mq-shell-offset { transition: margin-left 420ms cubic-bezier(.23,1,.32,1); }
+body.mq-sidebar-collapsed .mq-shell-offset { margin-left: 5rem; }
+@media (max-width: 767px) {
+  .mq-shell-offset,
+  body.mq-sidebar-collapsed .mq-shell-offset { margin-left: 0; }
+}
+
+@keyframes mq-sidebar-pop {
+  0% { opacity: 0; transform: translateX(-8px) scale(.96); }
+  100% { opacity: 1; transform: translateX(0) scale(1); }
+}
+.mq-sidebar-item-enter { animation: mq-sidebar-pop 420ms cubic-bezier(.23,1,.32,1) both; }
+
 /* ===== Missão Quitério (scoped) ===== */
 .missao-scope {
   --quiz-button-foreground: #000000;

@@ -11,6 +11,12 @@ const FALLBACK_ITEM: NewsItem = {
   publishedAt: "2026-11-30T00:00:00-03:00",
 };
 
+const LOCAL_BANNER_IMAGES = [
+  "/assets/news/imagem1.webp",
+  "/assets/news/imagem2.jpg",
+  "/assets/news/imagem3.jpg",
+];
+
 function formatDate(value: string) {
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return "Atualização recente";
@@ -50,12 +56,11 @@ function NewsCard({ item, localImage, prominent = false }: { item: NewsItem; loc
 export default function NewsBanner() {
   const [items, setItems] = useState<NewsItem[]>([]);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [imageRotation, setImageRotation] = useState(0);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
   const [paused, setPaused] = useState(false);
   const [lastUpdated, setLastUpdated] = useState<string | null>(null);
-  const localBannerImages = ["/assets/news/imagem1.webp", "/assets/news/imagem2.jpg", "/assets/news/imagem3.jpg"];
-
   const loadNews = useCallback(async () => {
     setLoading(true);
     setError(false);
@@ -77,6 +82,13 @@ export default function NewsBanner() {
   }, []);
 
   useEffect(() => { void loadNews(); }, [loadNews]);
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setImageRotation((current) => (current + 1) % LOCAL_BANNER_IMAGES.length);
+    }, 2_000);
+    return () => window.clearInterval(timer);
+  }, []);
 
   useEffect(() => {
     if (paused || items.length < 2) return;
@@ -115,7 +127,7 @@ export default function NewsBanner() {
         </div>
       ) : (
         <div className="relative z-10 grid gap-4 md:grid-cols-[1.35fr_0.8fr_0.8fr]" aria-live="polite">
-          {visibleItems.map((item, index) => <NewsCard key={`${item.id}-${index}`} item={item} localImage={localBannerImages[index]} prominent={index === 0} />)}
+          {visibleItems.map((item, index) => <NewsCard key={`${item.id}-${index}`} item={item} localImage={LOCAL_BANNER_IMAGES[(index + imageRotation) % LOCAL_BANNER_IMAGES.length]} prominent={index === 0} />)}
         </div>
       )}
 

@@ -106,6 +106,71 @@ const sections = [
   },
 ];
 
+const copyrightSections = [
+  {
+    number: '1',
+    title: 'Respeito à propriedade intelectual',
+    content: [
+      'A Biblioteca Maria Quitéria reconhece e respeita os direitos autorais de escritores, tradutores, ilustradores, editoras, instituições e demais titulares de direitos sobre obras literárias e materiais educacionais.',
+      'A plataforma possui finalidade educacional, buscando incentivar a leitura e facilitar a consulta a materiais de conhecimento.',
+    ],
+  },
+  {
+    number: '2',
+    title: 'Acervo físico da escola',
+    content: [
+      'Os livros físicos disponibilizados para empréstimo integram o acervo da biblioteca ou foram incorporados a ele por meios legítimos.',
+      'O empréstimo e a consulta deverão respeitar as regras estabelecidas pela instituição.',
+    ],
+  },
+  {
+    number: '3',
+    title: 'Acervo digital',
+    content: [
+      'O aplicativo poderá apresentar informações bibliográficas, imagens de identificação, descrições e links de acesso a obras disponibilizadas em plataformas digitais externas.',
+      'Sempre que disponíveis, serão apresentados:',
+      { list: ['Título da obra', 'Nome do autor', 'Tradutor', 'Editora', 'Plataforma de origem', 'Link para acesso à publicação original'] },
+    ],
+  },
+  {
+    number: '4',
+    title: 'Conteúdos de terceiros',
+    content: [
+      'A Biblioteca Maria Quitéria poderá direcionar seus usuários a plataformas que disponibilizam livros para leitura ou audição.',
+      'O aplicativo não reivindica autoria ou propriedade sobre essas obras.',
+      'A inclusão de um link não representa autorização para reproduzir, armazenar ou distribuir arquivos protegidos por direitos autorais.',
+    ],
+  },
+  {
+    number: '5',
+    title: 'Obras em domínio público e licenças',
+    content: [
+      'As obras em domínio público poderão ser indicadas para consulta, respeitadas as condições legais aplicáveis.',
+      'Obras disponibilizadas mediante licenças específicas deverão observar as condições estabelecidas pelos respectivos titulares.',
+      'Também deverão ser respeitados os direitos próprios de traduções, adaptações, ilustrações e edições.',
+    ],
+  },
+  {
+    number: '6',
+    title: 'Reprodução e distribuição',
+    content: ['A reprodução, distribuição, publicação ou disponibilização de obras protegidas deverá ocorrer mediante autorização do titular dos direitos ou quando houver hipótese legal que permita a utilização.'],
+  },
+  {
+    number: '7',
+    title: 'Solicitações dos titulares',
+    content: [
+      'Autores, editoras, representantes legais e demais titulares poderão comunicar possíveis irregularidades relacionadas às obras indicadas no aplicativo.',
+      'As solicitações serão analisadas pela administração da biblioteca, que poderá corrigir informações ou retirar links quando necessário.',
+      'E-mail para contato: [PREENCHER QUANDO DEFINIDO].',
+    ],
+  },
+  {
+    number: '8',
+    title: 'Legislação',
+    content: ['Este documento observa a Lei nº 9.610/1998 (Lei de Direitos Autorais) e demais normas brasileiras relacionadas à propriedade intelectual.'],
+  },
+];
+
 export const InstitutionalDataView: React.FC<InstitutionalDataViewProps> = ({ onBackToHome }) => {
   const { isDark } = useTheme();
   const panel = isDark ? 'border-[#163650] bg-[#092032]' : 'border-slate-200 bg-white shadow-sm';
@@ -159,6 +224,37 @@ export const InstitutionalDataView: React.FC<InstitutionalDataViewProps> = ({ on
                 </div>
               </article>
             ))}
+            <div className={`mt-10 rounded-2xl border p-5 sm:p-6 ${isDark ? 'border-cyan-400/30 bg-[#071f31]' : 'border-cyan-200 bg-cyan-50/60'}`}>
+              <div className="flex items-start gap-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#25247d] to-[#087f86] text-white shadow-lg"><ShieldCheck className="h-5 w-5" /></span>
+                <div>
+                  <p className={`text-xs font-bold uppercase tracking-[0.16em] ${isDark ? 'text-cyan-300' : 'text-cyan-700'}`}>Seção complementar</p>
+                  <h2 className={`mt-1 text-2xl font-black ${heading}`}>Direitos Autorais</h2>
+                  <p className={`mt-2 text-sm leading-6 ${body}`}>Biblioteca Maria Quitéria · Instituição: Escola Estadual do Campo Maria Quitéria</p>
+                  <p className={`mt-1 text-xs ${muted}`}>Última atualização: 13/12/2026</p>
+                </div>
+              </div>
+            </div>
+            {copyrightSections.map((section) => (
+              <article key={`copyright-${section.number}`} className={`rounded-2xl border p-5 sm:p-6 ${isDark ? 'border-cyan-400/20 bg-[#061b2b]/75' : 'border-cyan-100 bg-white'}`}>
+                <div className="flex items-start gap-4">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-cyan-600 text-sm font-black text-white shadow-lg">{section.number}</span>
+                  <div className="min-w-0 flex-1">
+                    <h2 className={`text-lg font-black sm:text-xl ${heading}`}>{section.title}</h2>
+                    <div className={`mt-3 space-y-3 text-sm leading-7 sm:text-[15px] ${body}`}>
+                      {section.content.map((item, index) => typeof item === 'string' ? <p key={index}>{item}</p> : (
+                        <ul key={index} className="space-y-2 pl-1">
+                          {item.list.map((entry: string) => <li key={entry} className="flex gap-2"><CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-cyan-500" /><span>{entry}</span></li>)}
+                        </ul>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </article>
+            ))}
+            <p className={`rounded-2xl border p-5 text-sm font-semibold leading-7 ${isDark ? 'border-emerald-400/25 bg-emerald-400/5 text-emerald-100' : 'border-emerald-200 bg-emerald-50 text-emerald-800'}`}>
+              A Biblioteca Maria Quitéria reafirma seu compromisso com a valorização dos autores, o respeito à produção intelectual e o incentivo responsável à leitura.
+            </p>
           </div>
 
           <aside className="space-y-4 lg:sticky lg:top-6 lg:self-start">

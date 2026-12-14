@@ -28,7 +28,7 @@ const sections = [
     content: [
       'O cadastro básico dos estudantes utiliza:',
       { list: ['Nome', 'Turma', 'Código de identificação gerado automaticamente pelo aplicativo'] },
-      'O sistema não exige CPF, RG, endereço ou telefone para esse cadastro.',
+      'O sistema não exige CPF, RG, Foto, endereço ou telefone para esse cadastro.',
       'Cada usuário deverá utilizar sua identificação corretamente, sendo proibido utilizar o código de outro estudante.',
     ],
   },

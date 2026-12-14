@@ -1,6 +1,6 @@
 // @ts-nocheck
 import React from 'react';
-import { ArrowLeft, BookOpen, CalendarDays, CheckCircle2, FileText, Mail, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, BookOpen, CalendarDays, CheckCircle2, ExternalLink, FileText, Mail, ShieldCheck } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import institutionalPhoto from '../assets/images/biblioteca_cecmq_livros_animation_1788232333899.jpg';
 
@@ -171,6 +171,52 @@ const copyrightSections = [
   },
 ];
 
+const sourceSections = [
+  {
+    number: '1',
+    title: 'Apresentação',
+    content: [
+      'A Biblioteca Maria Quitéria poderá utilizar informações bibliográficas e referências de diferentes fontes para ampliar as oportunidades de leitura e pesquisa dos estudantes.',
+      'Esta página apresenta as plataformas e instituições utilizadas como fontes de consulta e indicação de acervos digitais.',
+    ],
+  },
+  {
+    number: '3',
+    title: 'Créditos das obras',
+    content: [
+      'Sempre que as informações estiverem disponíveis, serão identificados:',
+      { list: ['Autores', 'Tradutores', 'Ilustradores', 'Editoras', 'Instituições responsáveis', 'Fontes originais de publicação'] },
+      'A apresentação de uma obra no catálogo não representa aquisição de seus direitos autorais pela biblioteca.',
+    ],
+  },
+  {
+    number: '4',
+    title: 'Atualização das fontes',
+    content: ['As plataformas e os links poderão ser atualizados, substituídos ou removidos conforme sua disponibilidade e suas condições de utilização.'],
+  },
+  {
+    number: '5',
+    title: 'Sugestões e correções',
+    content: [
+      'Autores, instituições, editoras e usuários poderão comunicar erros de identificação, solicitar correções ou indicar novas fontes de consulta.',
+      'E-mail: [PREENCHER QUANDO DEFINIDO].',
+    ],
+  },
+];
+
+const sourcePlatforms = [
+  {
+    name: 'Baixe Livros',
+    description: 'Plataforma de consulta e localização de obras digitais.',
+    url: 'https://www.baixelivros.com.br/',
+  },
+  {
+    name: 'Portal Domínio Público',
+    description: 'Biblioteca digital do Governo Federal, destinada à consulta de obras disponibilizadas publicamente.',
+    url: 'http://www.dominiopublico.gov.br/',
+  },
+];
+
 export const InstitutionalDataView: React.FC<InstitutionalDataViewProps> = ({ onBackToHome }) => {
   const { isDark } = useTheme();
   const panel = isDark ? 'border-[#163650] bg-[#092032]' : 'border-slate-200 bg-white shadow-sm';
@@ -254,6 +300,55 @@ export const InstitutionalDataView: React.FC<InstitutionalDataViewProps> = ({ on
             ))}
             <p className={`rounded-2xl border p-5 text-sm font-semibold leading-7 ${isDark ? 'border-emerald-400/25 bg-emerald-400/5 text-emerald-100' : 'border-emerald-200 bg-emerald-50 text-emerald-800'}`}>
               A Biblioteca Maria Quitéria reafirma seu compromisso com a valorização dos autores, o respeito à produção intelectual e o incentivo responsável à leitura.
+            </p>
+            <div className={`mt-10 rounded-2xl border p-5 sm:p-6 ${isDark ? 'border-purple-400/30 bg-[#171536]' : 'border-purple-200 bg-purple-50/60'}`}>
+              <div className="flex items-start gap-4">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#7c3aed] to-[#087f86] text-white shadow-lg"><FileText className="h-5 w-5" /></span>
+                <div>
+                  <p className={`text-xs font-bold uppercase tracking-[0.16em] ${isDark ? 'text-purple-300' : 'text-purple-700'}`}>Seção complementar</p>
+                  <h2 className={`mt-1 text-2xl font-black ${heading}`}>Fontes e Créditos</h2>
+                  <p className={`mt-2 text-sm leading-6 ${body}`}>Biblioteca Maria Quitéria · Instituição: Escola Estadual do Campo Maria Quitéria</p>
+                  <p className={`mt-1 text-xs ${muted}`}>Última atualização: 13/12/2026</p>
+                </div>
+              </div>
+            </div>
+            <article className={`rounded-2xl border p-5 sm:p-6 ${isDark ? 'border-purple-400/20 bg-[#061b2b]/75' : 'border-purple-100 bg-white'}`}>
+              <div className="flex items-start gap-4">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-purple-600 text-sm font-black text-white shadow-lg">2</span>
+                <div className="min-w-0 flex-1">
+                  <h2 className={`text-lg font-black sm:text-xl ${heading}`}>Plataformas de consulta</h2>
+                  <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                    {sourcePlatforms.map((platform) => (
+                      <a key={platform.url} href={platform.url} target="_blank" rel="noopener noreferrer" className={`group rounded-xl border p-4 transition hover:-translate-y-0.5 ${isDark ? 'border-[#163650] bg-[#092032] hover:border-purple-400/50' : 'border-slate-200 bg-slate-50 hover:border-purple-300'}`}>
+                        <span className={`flex items-center justify-between gap-2 text-sm font-black ${heading}`}><span>{platform.name}</span><ExternalLink className="h-4 w-4 shrink-0 text-purple-500 transition group-hover:translate-x-0.5" /></span>
+                        <span className={`mt-2 block text-xs leading-5 ${muted}`}>{platform.description}</span>
+                        <span className="mt-3 block break-all text-[11px] font-semibold text-cyan-500">{platform.url}</span>
+                      </a>
+                    ))}
+                  </div>
+                  <p className={`mt-4 text-sm leading-7 ${body}`}><strong className={heading}>Outras bibliotecas digitais</strong><br />Poderão ser incluídas bibliotecas públicas, universidades, instituições educacionais e projetos que disponibilizem seus materiais para consulta.</p>
+                </div>
+              </div>
+            </article>
+            {sourceSections.map((section) => (
+              <article key={`source-${section.number}`} className={`rounded-2xl border p-5 sm:p-6 ${isDark ? 'border-purple-400/20 bg-[#061b2b]/75' : 'border-purple-100 bg-white'}`}>
+                <div className="flex items-start gap-4">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-purple-600 text-sm font-black text-white shadow-lg">{section.number}</span>
+                  <div className="min-w-0 flex-1">
+                    <h2 className={`text-lg font-black sm:text-xl ${heading}`}>{section.title}</h2>
+                    <div className={`mt-3 space-y-3 text-sm leading-7 sm:text-[15px] ${body}`}>
+                      {section.content.map((item, index) => typeof item === 'string' ? <p key={index}>{item}</p> : (
+                        <ul key={index} className="space-y-2 pl-1">
+                          {item.list.map((entry: string) => <li key={entry} className="flex gap-2"><CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-purple-500" /><span>{entry}</span></li>)}
+                        </ul>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </article>
+            ))}
+            <p className={`rounded-2xl border p-5 text-sm font-semibold leading-7 ${isDark ? 'border-cyan-400/25 bg-cyan-400/5 text-cyan-100' : 'border-cyan-200 bg-cyan-50 text-cyan-800'}`}>
+              Nosso compromisso é ampliar o acesso à leitura e ao conhecimento, valorizando os autores e as instituições que contribuem para a educação.
             </p>
           </div>
 

@@ -1,6 +1,6 @@
 // @ts-nocheck
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, ExternalLink, RefreshCw, X, FileText, Headphones, BookOpen, Download, Link2, Check, Users, SlidersHorizontal, Plus, Grid2X2, Heart, Sparkles, Mountain, Feather, Smile, UserRound, Atom, GraduationCap, Landmark, ChevronDown } from 'lucide-react';
+import { Search, ExternalLink, RefreshCw, X, FileText, Headphones, BookOpen, Download, Check, Users, SlidersHorizontal, Plus, Grid2X2, Heart, Sparkles, Mountain, Feather, Smile, UserRound, Atom, GraduationCap, Landmark, ChevronDown } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { BookCover } from './BookCover';
 import { getPublicCatalogRecordKey, readPublicCatalogCustomBooks, readPublicCatalogImageOverrides, readPublicCatalogPdfOverrides } from '../utils/publicCatalogImages';
@@ -24,7 +24,6 @@ export function PublicDataView() {
   const [selected] = useState(DATASETS[0]);
   const [selectedRecord, setSelectedRecord] = useState<any>(null);
   const [showPdfReader, setShowPdfReader] = useState(false);
-  const [copiedBookLink, setCopiedBookLink] = useState(false);
   const [preview, setPreview] = useState<any>(null);
   const [coverOverrides, setCoverOverrides] = useState<Record<string, string>>(() => readPublicCatalogImageOverrides());
   const [pdfOverrides, setPdfOverrides] = useState<Record<string, string>>(() => readPublicCatalogPdfOverrides());
@@ -110,13 +109,6 @@ export function PublicDataView() {
 
   const getBookLinkKey = (record: any) => String(record?.slug || record?.id || record?.url || record?.titulo_inferido_do_slug || '');
 
-  const getBookInternalUrl = (record: any) => {
-    if (typeof window === 'undefined') return '';
-    const url = new URL(window.location.href);
-    url.searchParams.set('livro', getBookLinkKey(record));
-    return url.toString();
-  };
-
   const updateBookQuery = (record: any) => {
     if (typeof window === 'undefined') return;
     const url = new URL(window.location.href);
@@ -135,24 +127,12 @@ export function PublicDataView() {
     updateBookQuery(record);
     setSelectedRecord(record);
     setShowPdfReader(false);
-    setCopiedBookLink(false);
   };
 
   const closeBook = () => {
     clearBookQuery();
     setSelectedRecord(null);
     setShowPdfReader(false);
-    setCopiedBookLink(false);
-  };
-
-  const copyBookLink = async (record: any) => {
-    try {
-      await navigator.clipboard.writeText(getBookInternalUrl(record));
-      setCopiedBookLink(true);
-      window.setTimeout(() => setCopiedBookLink(false), 1800);
-    } catch {
-      setError('Não foi possível copiar o link automaticamente.');
-    }
   };
 
   useEffect(() => {
@@ -249,7 +229,6 @@ export function PublicDataView() {
               </div>
               <div className="flex shrink-0 items-center gap-2">
                 <span className="hidden rounded-lg border border-cyan-400/20 px-3 py-2 text-xs font-semibold text-cyan-300 sm:inline-flex">Fonte: {selectedRecord.sourceName || 'Baixe Livros'}</span>
-              <button type="button" onClick={() => copyBookLink(selectedRecord)} className="inline-flex items-center gap-2 rounded-lg border border-cyan-400/30 px-3 py-2 text-xs font-bold text-cyan-200 transition hover:bg-cyan-400/10" title="Copiar link desta ficha">{copiedBookLink ? <Check className="h-4 w-4 text-emerald-300" /> : <Link2 className="h-4 w-4" />}<span className="hidden sm:inline">{copiedBookLink ? 'Link copiado' : 'Copiar link'}</span></button>
               <button onClick={closeBook} className="rounded-lg border border-rose-400/30 p-2 text-rose-300 transition hover:bg-rose-400/10" aria-label="Fechar visualização"><X className="h-5 w-5" /></button>
               </div>
             </div>

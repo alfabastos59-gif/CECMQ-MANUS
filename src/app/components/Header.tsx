@@ -173,7 +173,7 @@ export const Header: React.FC<HeaderProps> = ({
         <button type="button" onClick={() => setMobileOpen(true)} className="rounded-xl border border-white/15 bg-white/10 p-2.5 text-white transition hover:rotate-3 hover:bg-white/20" aria-label="Abrir menu"><Menu className="h-5 w-5" /></button>
       </div>
 
-      <aside className={`fixed bottom-0 left-0 top-0 z-50 hidden flex-col border-r shadow-[12px_0_40px_rgba(10,4,60,0.22)] transition-[width,transform] duration-500 ease-out md:flex ${sidebarBackground} ${collapsed ? 'w-20' : 'w-72'}`}>
+      <aside className={`fixed bottom-0 left-0 top-0 z-50 hidden flex-col overflow-hidden border-r shadow-[12px_0_40px_rgba(10,4,60,0.22)] transition-[width,transform] duration-500 ease-out md:flex ${sidebarBackground} ${collapsed ? 'w-20' : 'w-72'}`}>
         <div className={`flex h-24 shrink-0 items-center border-b border-white/10 px-4 ${collapsed ? 'justify-center' : 'justify-between'}`}>
           <button type="button" onClick={() => setActiveTab('inicio')} className={`flex items-center gap-3 overflow-hidden text-left ${collapsed ? 'justify-center' : ''}`} aria-label="Ir para o início">
             <span className="relative shrink-0"><Logo size="md" /><span className="absolute -right-1 -top-1 h-3 w-3 animate-ping rounded-full bg-pink-400/70" /><span className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-pink-400" /></span>
@@ -182,6 +182,7 @@ export const Header: React.FC<HeaderProps> = ({
           {!collapsed && <button type="button" onClick={() => setCollapsed(true)} className="rounded-xl p-2 text-indigo-200 transition hover:bg-white/10 hover:text-white" aria-label="Recolher menu"><ChevronLeft className="h-4 w-4" /></button>}
         </div>
 
+        <div className="mq-sidebar-scroll min-h-0 flex-1 overflow-y-auto overscroll-contain">
         <div className={`px-4 pt-5 ${collapsed ? 'px-3' : ''}`}>
           <div className={`mb-4 flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-indigo-200/60 ${collapsed ? 'justify-center' : ''}`}><PanelLeft className="h-3.5 w-3.5" /><span className={collapsed ? 'hidden' : ''}>Menu principal</span></div>
           <nav className="space-y-1.5" aria-label="Menu principal">{NAV_ITEMS.map(renderNavItem)}</nav>
@@ -193,7 +194,8 @@ export const Header: React.FC<HeaderProps> = ({
           {onOpenOpeningVideo && <button type="button" onClick={onOpenOpeningVideo} className="group flex w-full items-center gap-3 rounded-2xl px-3 py-2.5 text-left text-xs font-bold text-indigo-100/75 transition hover:bg-white/10 hover:text-white" title={collapsed ? 'Vídeo de abertura' : undefined}><span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-fuchsia-400 to-violet-600 text-white shadow-lg group-hover:rotate-6"><Film className="h-3.5 w-3.5" /></span><span className={`whitespace-nowrap transition-all duration-300 ${collapsed ? 'max-w-0 overflow-hidden opacity-0' : 'max-w-[12rem] opacity-100'}`}>Vídeo de abertura</span></button>}
         </div>
 
-        <div className={`mt-auto px-4 pb-5 ${collapsed ? 'px-3' : ''}`}>{account}</div>
+        <div className={`px-4 pb-5 pt-4 ${collapsed ? 'px-3' : ''}`}>{account}</div>
+        </div>
         {collapsed && <button type="button" onClick={() => setCollapsed(false)} className="absolute -right-3 top-28 flex h-7 w-7 items-center justify-center rounded-full border border-indigo-300/30 bg-[#312b9a] text-white shadow-lg transition hover:scale-110" aria-label="Expandir menu"><ChevronRight className="h-4 w-4" /></button>}
       </aside>
 

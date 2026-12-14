@@ -14,15 +14,16 @@ export function getNewsBannerImages(): string[] {
     if (!saved) return DEFAULT_NEWS_BANNER_IMAGES;
     const parsed = JSON.parse(saved);
     if (!Array.isArray(parsed)) return DEFAULT_NEWS_BANNER_IMAGES;
-    const images = parsed.filter((value): value is string => typeof value === 'string' && value.trim().length > 0).slice(0, 3);
-    return images.length === 3 ? images : DEFAULT_NEWS_BANNER_IMAGES;
+    const images = parsed.filter((value): value is string => typeof value === 'string' && value.trim().length > 0).slice(0, 12);
+    return images.length > 0 ? images : DEFAULT_NEWS_BANNER_IMAGES;
   } catch {
     return DEFAULT_NEWS_BANNER_IMAGES;
   }
 }
 
 export function saveNewsBannerImages(images: string[]) {
-  const next = images.slice(0, 3).map((image) => image.trim());
+  const next = images.slice(0, 12).map((image) => image.trim()).filter(Boolean);
+  if (next.length === 0) return;
   window.localStorage.setItem(NEWS_BANNER_IMAGES_KEY, JSON.stringify(next));
   window.dispatchEvent(new Event(NEWS_BANNER_IMAGES_EVENT));
 }

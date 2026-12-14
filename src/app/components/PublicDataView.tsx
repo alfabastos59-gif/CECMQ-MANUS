@@ -216,9 +216,9 @@ export function PublicDataView() {
           })}
         </div>
 
-        <div className="mt-2 flex items-end justify-between gap-3 text-white">
-          <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b8f2df]">Acervo digital</p><h1 className="mt-1 text-2xl font-black sm:text-3xl">Catálogo completo</h1></div>
-          <span className="rounded-full bg-[#064c51]/70 px-4 py-2 text-xs font-bold">{preview?.catalogo?.quantidade_registros?.toLocaleString('pt-BR') || records.length} livros</span>
+        <div className="mt-2 flex flex-col gap-3 text-white sm:flex-row sm:items-end sm:justify-between">
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:gap-5"><div><p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b8f2df]">Acervo digital</p><h1 className="mt-1 text-2xl font-black sm:text-3xl">Catálogo completo</h1></div><p className="max-w-2xl rounded-xl border border-[#f6d365]/35 bg-[#173c3d]/55 px-3 py-2 text-[11px] leading-5 text-[#fff4c9]">A Lei nº 9.610/1998 (Lei de Direitos Autorais) estabelece que a reprodução e a distribuição de obras protegidas dependem, em regra, de autorização do titular dos direitos.</p></div>
+          <span className="w-fit rounded-full bg-[#064c51]/70 px-4 py-2 text-xs font-bold">{preview?.catalogo?.quantidade_registros?.toLocaleString('pt-BR') || records.length} livros</span>
         </div>
 
         {selectedTag && <button type="button" onClick={() => setSelectedTag('')} className="mt-3 rounded-full bg-[#fffaf0] px-4 py-2 text-xs font-bold text-[#087f86]">Tag: {selectedTag} ×</button>}

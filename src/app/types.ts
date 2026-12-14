@@ -144,6 +144,7 @@ export type ActiveTab =
   | 'emprestimos'
   | 'sugestoes'
   | 'dados_publicos'
+  | 'dados_institucionais'
   | 'sobre'
   | 'admin'
   | 'relatorios'

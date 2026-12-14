@@ -84,6 +84,14 @@ export const Footer: React.FC<FooterProps> = ({
                   Sugerir Livro
                 </button>
               </li>
+              <li>
+                <button
+                  onClick={() => setActiveTab('dados_institucionais')}
+                  className={`hover:text-cyan-500 transition-colors cursor-pointer ${isDark ? 'text-slate-400' : 'text-slate-600'}`}
+                >
+                  Dados Institucionais
+                </button>
+              </li>
             </ul>
           </div>
 
@@ -171,4 +179,3 @@ export const Footer: React.FC<FooterProps> = ({
     </footer>
   );
 };
-

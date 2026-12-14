@@ -26,6 +26,7 @@ import { RankingView } from './components/RankingView';
 import MissaoJogo from '../missao/MissaoJogo';
 import { Footer } from './components/Footer';
 import { PublicDataView } from './components/PublicDataView';
+import { InstitutionalDataView } from './components/InstitutionalDataView';
 import NewsBanner from './components/NewsBanner';
 
 const safeSetItem = (key: string, value: string) => {
@@ -189,7 +190,7 @@ export default function App() {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
       const requestedTab = params.get('tab') as ActiveTab | null;
-      const validTabs: ActiveTab[] = ['inicio', 'catalogo', 'ranking', 'missao_quiterio', 'meu_historico', 'emprestimos', 'sugestoes', 'dados_publicos', 'sobre', 'admin', 'relatorios', 'mobile_view'];
+      const validTabs: ActiveTab[] = ['inicio', 'catalogo', 'ranking', 'missao_quiterio', 'meu_historico', 'emprestimos', 'sugestoes', 'dados_publicos', 'dados_institucionais', 'sobre', 'admin', 'relatorios', 'mobile_view'];
       if (requestedTab && validTabs.includes(requestedTab)) return requestedTab;
       if (params.has('livro')) return 'dados_publicos';
     }
@@ -1129,6 +1130,11 @@ export default function App() {
 
         {/* TAB: DADOS PÚBLICOS EXTRAÍDOS */}
         {activeTab === 'dados_publicos' && <PublicDataView />}
+
+        {/* TAB: DADOS INSTITUCIONAIS / TERMOS DE USO */}
+        {activeTab === 'dados_institucionais' && (
+          <InstitutionalDataView onBackToHome={() => setActiveTab('inicio')} />
+        )}
 
         {/* TAB 5: SOBRE */}
         {activeTab === 'sobre' && (

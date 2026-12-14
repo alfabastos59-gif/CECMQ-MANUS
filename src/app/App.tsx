@@ -982,9 +982,11 @@ export default function App() {
     );
   };
 
+  const isAdminView = activeTab === 'admin' && session.role === 'admin';
+
   return (
     <div
-      className={`mq-shell-offset min-h-screen flex flex-col font-sans transition-colors duration-200 pt-16 md:ml-72 md:pt-0 ${
+      className={`${isAdminView ? '' : 'mq-shell-offset pt-16 md:ml-72 md:pt-0'} min-h-screen flex flex-col font-sans transition-colors duration-200 ${
         isEmerald
           ? 'bg-[#021726] text-slate-100 selection:bg-[#00e676] selection:text-slate-950'
           : isPurple
@@ -1012,26 +1014,28 @@ export default function App() {
       )}
 
       {/* Global Header */}
-      <Header
-        activeTab={activeTab}
-        setActiveTab={handleNavigateTab}
-        onOpenDesignSystem={() => setIsDesignSystemOpen(true)}
-        onOpenRegisterBook={() => setIsRegisterBookOpen(true)}
-        searchQuery={searchQuery}
-        setSearchQuery={setSearchQuery}
-        session={session}
-        onOpenLogin={handleOpenLogin}
-        onLogout={handleLogout}
-        cloudSyncStatus={cloudSyncStatus}
-        lastSyncTime={lastCloudSyncTime}
-        books={books}
-        loans={loans}
-        students={students}
-        suggestions={suggestions}
-        adminUsers={adminUsers}
-        auditLogs={auditLogs}
-        onManualSyncTrigger={handleManualSyncToCloud}
-      />
+      {!isAdminView && (
+        <Header
+          activeTab={activeTab}
+          setActiveTab={handleNavigateTab}
+          onOpenDesignSystem={() => setIsDesignSystemOpen(true)}
+          onOpenRegisterBook={() => setIsRegisterBookOpen(true)}
+          searchQuery={searchQuery}
+          setSearchQuery={setSearchQuery}
+          session={session}
+          onOpenLogin={handleOpenLogin}
+          onLogout={handleLogout}
+          cloudSyncStatus={cloudSyncStatus}
+          lastSyncTime={lastCloudSyncTime}
+          books={books}
+          loans={loans}
+          students={students}
+          suggestions={suggestions}
+          adminUsers={adminUsers}
+          auditLogs={auditLogs}
+          onManualSyncTrigger={handleManualSyncToCloud}
+        />
+      )}
 
       {/* Main Tab Content */}
       <main className="flex-1">

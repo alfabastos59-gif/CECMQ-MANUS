@@ -2,6 +2,7 @@
 import React from 'react';
 import { ArrowLeft, BookOpen, CalendarDays, CheckCircle2, FileText, Mail, ShieldCheck } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
+import institutionalPhoto from '../assets/images/biblioteca_cecmq_livros_animation_1788232333899.jpg';
 
 interface InstitutionalDataViewProps {
   onBackToHome?: () => void;
@@ -118,16 +119,24 @@ export const InstitutionalDataView: React.FC<InstitutionalDataViewProps> = ({ on
         <div className="relative overflow-hidden bg-gradient-to-br from-[#25247d] via-[#34339c] to-[#087f86] px-6 py-10 text-white sm:px-10 lg:px-14 lg:py-14">
           <div className="absolute -right-12 -top-16 h-48 w-48 rounded-full bg-white/10 blur-2xl" />
           <div className="absolute -bottom-24 left-1/3 h-56 w-56 rounded-full bg-cyan-300/10 blur-3xl" />
-          <div className="relative z-10 max-w-3xl">
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-cyan-50">
-              <FileText className="h-4 w-4" /> Dados Institucionais
+          <div className="relative z-10 flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+            <div className="max-w-3xl">
+              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-cyan-50">
+                <FileText className="h-4 w-4" /> Dados Institucionais
+              </div>
+              <h1 className="text-3xl font-black tracking-tight sm:text-4xl lg:text-5xl">Termos de Uso</h1>
+              <p className="mt-3 text-lg font-semibold text-cyan-50 sm:text-xl">Biblioteca Maria Quitéria</p>
+              <p className="mt-2 text-sm leading-6 text-indigo-100 sm:text-base">Instituição: Escola Estadual do Campo Maria Quitéria</p>
+              <div className="mt-6 inline-flex items-center gap-2 rounded-xl border border-white/20 bg-black/10 px-3 py-2 text-xs font-semibold text-indigo-100">
+                <CalendarDays className="h-4 w-4" /> Última atualização: 13/12/2026
+              </div>
             </div>
-            <h1 className="text-3xl font-black tracking-tight sm:text-4xl lg:text-5xl">Termos de Uso</h1>
-            <p className="mt-3 text-lg font-semibold text-cyan-50 sm:text-xl">Biblioteca Maria Quitéria</p>
-            <p className="mt-2 text-sm leading-6 text-indigo-100 sm:text-base">Instituição: Escola Estadual do Campo Maria Quitéria</p>
-            <div className="mt-6 inline-flex items-center gap-2 rounded-xl border border-white/20 bg-black/10 px-3 py-2 text-xs font-semibold text-indigo-100">
-              <CalendarDays className="h-4 w-4" /> Última atualização: 13/12/2026
-            </div>
+            <figure className="w-full max-w-sm shrink-0 self-center lg:self-auto">
+              <div className="overflow-hidden rounded-2xl border border-white/30 bg-black/20 p-1.5 shadow-2xl shadow-indigo-950/40">
+                <img src={institutionalPhoto} alt="Imagem institucional da Biblioteca Maria Quitéria" className="h-44 w-full rounded-xl object-cover sm:h-52" />
+              </div>
+              <figcaption className="mt-2 text-center text-xs font-semibold text-indigo-100">Biblioteca Maria Quitéria</figcaption>
+            </figure>
           </div>
         </div>
 

@@ -1,6 +1,6 @@
 // @ts-nocheck
 import React, { useEffect, useMemo, useState } from 'react';
-import { Search, ExternalLink, RefreshCw, X, FileText, Headphones, ShieldCheck, BookOpen, Download, Link2, Check, Users, SlidersHorizontal, Plus, Grid2X2, Heart, Sparkles, Mountain, Feather, Smile, UserRound, Atom, GraduationCap, Landmark, ChevronDown } from 'lucide-react';
+import { Search, ExternalLink, RefreshCw, X, FileText, Headphones, BookOpen, Download, Link2, Check, Users, SlidersHorizontal, Plus, Grid2X2, Heart, Sparkles, Mountain, Feather, Smile, UserRound, Atom, GraduationCap, Landmark, ChevronDown } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { BookCover } from './BookCover';
 import { getPublicCatalogRecordKey, readPublicCatalogCustomBooks, readPublicCatalogImageOverrides, readPublicCatalogPdfOverrides } from '../utils/publicCatalogImages';
@@ -260,7 +260,6 @@ export function PublicDataView() {
                   <div className="mx-auto grid max-w-4xl gap-6 lg:grid-cols-[220px_1fr]">
                     <div className="flex flex-col items-center gap-3">
                       <BookCover book={withCustomCover(selectedRecord)} className="h-72 w-52 rounded-2xl object-cover shadow-xl" fallbackClassName="h-72 w-52 rounded-2xl shadow-xl" iconClassName="h-14 w-14" />
-                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-3 py-1.5 text-[11px] font-bold text-emerald-300"><ShieldCheck className="h-3.5 w-3.5" /> Acervo digital público</span>
                     </div>
                     <div className="min-w-0">
                       <p className="text-xs font-bold uppercase tracking-[0.16em] text-cyan-400">Livro digital</p>
